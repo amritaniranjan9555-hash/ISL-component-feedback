@@ -1,0 +1,856 @@
+{
+ "fold": 5,
+ "scheme": "loso6",
+ "validation_session": [
+  "S1"
+ ],
+ "reference_sessions": [
+  "S2",
+  "S3",
+  "S4",
+  "S5"
+ ],
+ "gates": {
+  "agreement_min": 0.8,
+  "wrong_max": 0.1,
+  "min_emitted": 20
+ },
+ "regenerated_samples_checked_against_stored_features": 50,
+ "display_condition": {
+  "finger_spread:closer together": {
+   "emitted": 14,
+   "correct": 14,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.785,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.215
+   ],
+   "gate": "insufficient data"
+  },
+  "finger_spread:more spread": {
+   "emitted": 158,
+   "correct": 151,
+   "wrong": 0,
+   "unverifiable": 7,
+   "agreement": 0.956,
+   "agreement_ci95": [
+    0.911,
+    0.978
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    -0.0,
+    0.024
+   ],
+   "gate": "PASS"
+  },
+  "fingers_point_more": {
+   "emitted": 90,
+   "correct": 41,
+   "wrong": 34,
+   "unverifiable": 15,
+   "agreement": 0.456,
+   "agreement_ci95": [
+    0.357,
+    0.558
+   ],
+   "wrong_rate": 0.378,
+   "wrong_ci95": [
+    0.285,
+    0.481
+   ],
+   "gate": "fail"
+  },
+  "flex_index:more bent": {
+   "emitted": 275,
+   "correct": 257,
+   "wrong": 3,
+   "unverifiable": 15,
+   "agreement": 0.935,
+   "agreement_ci95": [
+    0.899,
+    0.958
+   ],
+   "wrong_rate": 0.011,
+   "wrong_ci95": [
+    0.004,
+    0.032
+   ],
+   "gate": "PASS"
+  },
+  "flex_index:straighter": {
+   "emitted": 55,
+   "correct": 55,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.935,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.065
+   ],
+   "gate": "PASS"
+  },
+  "flex_middle:more bent": {
+   "emitted": 130,
+   "correct": 130,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.971,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.029
+   ],
+   "gate": "PASS"
+  },
+  "flex_middle:straighter": {
+   "emitted": 21,
+   "correct": 21,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.845,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.155
+   ],
+   "gate": "PASS"
+  },
+  "flex_pinky:more bent": {
+   "emitted": 137,
+   "correct": 131,
+   "wrong": 0,
+   "unverifiable": 6,
+   "agreement": 0.956,
+   "agreement_ci95": [
+    0.908,
+    0.98
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.027
+   ],
+   "gate": "PASS"
+  },
+  "flex_pinky:straighter": {
+   "emitted": 28,
+   "correct": 28,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.879,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.121
+   ],
+   "gate": "PASS"
+  },
+  "flex_ring:more bent": {
+   "emitted": 128,
+   "correct": 128,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.971,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.029
+   ],
+   "gate": "PASS"
+  },
+  "flex_ring:straighter": {
+   "emitted": 35,
+   "correct": 35,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.901,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.099
+   ],
+   "gate": "PASS"
+  },
+  "flex_thumb:more bent": {
+   "emitted": 174,
+   "correct": 121,
+   "wrong": 0,
+   "unverifiable": 53,
+   "agreement": 0.695,
+   "agreement_ci95": [
+    0.623,
+    0.759
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.022
+   ],
+   "gate": "fail"
+  },
+  "palm_faces_more": {
+   "emitted": 200,
+   "correct": 156,
+   "wrong": 44,
+   "unverifiable": 0,
+   "agreement": 0.78,
+   "agreement_ci95": [
+    0.718,
+    0.832
+   ],
+   "wrong_rate": 0.22,
+   "wrong_ci95": [
+    0.168,
+    0.282
+   ],
+   "gate": "fail"
+  },
+  "thumb_index_gap:closer to index": {
+   "emitted": 10,
+   "correct": 7,
+   "wrong": 0,
+   "unverifiable": 3,
+   "agreement": 0.7,
+   "agreement_ci95": [
+    0.397,
+    0.892
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    -0.0,
+    0.278
+   ],
+   "gate": "insufficient data"
+  },
+  "thumb_index_gap:further from index": {
+   "emitted": 12,
+   "correct": 12,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.757,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.243
+   ],
+   "gate": "insufficient data"
+  }
+ },
+ "all_clear_samples": {
+  "finger_spread:closer together": {
+   "emitted": 14,
+   "correct": 14,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.785,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.215
+   ]
+  },
+  "finger_spread:more spread": {
+   "emitted": 163,
+   "correct": 156,
+   "wrong": 0,
+   "unverifiable": 7,
+   "agreement": 0.957,
+   "agreement_ci95": [
+    0.914,
+    0.979
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.023
+   ]
+  },
+  "fingers_point_more": {
+   "emitted": 90,
+   "correct": 41,
+   "wrong": 34,
+   "unverifiable": 15,
+   "agreement": 0.456,
+   "agreement_ci95": [
+    0.357,
+    0.558
+   ],
+   "wrong_rate": 0.378,
+   "wrong_ci95": [
+    0.285,
+    0.481
+   ]
+  },
+  "flex_index:more bent": {
+   "emitted": 278,
+   "correct": 257,
+   "wrong": 6,
+   "unverifiable": 15,
+   "agreement": 0.924,
+   "agreement_ci95": [
+    0.887,
+    0.95
+   ],
+   "wrong_rate": 0.022,
+   "wrong_ci95": [
+    0.01,
+    0.046
+   ]
+  },
+  "flex_index:straighter": {
+   "emitted": 61,
+   "correct": 61,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.941,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.059
+   ]
+  },
+  "flex_middle:more bent": {
+   "emitted": 130,
+   "correct": 130,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.971,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.029
+   ]
+  },
+  "flex_middle:straighter": {
+   "emitted": 22,
+   "correct": 22,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.851,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.149
+   ]
+  },
+  "flex_pinky:more bent": {
+   "emitted": 139,
+   "correct": 133,
+   "wrong": 0,
+   "unverifiable": 6,
+   "agreement": 0.957,
+   "agreement_ci95": [
+    0.909,
+    0.98
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    -0.0,
+    0.027
+   ]
+  },
+  "flex_pinky:straighter": {
+   "emitted": 35,
+   "correct": 35,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.901,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.099
+   ]
+  },
+  "flex_ring:more bent": {
+   "emitted": 128,
+   "correct": 128,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.971,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.029
+   ]
+  },
+  "flex_ring:straighter": {
+   "emitted": 40,
+   "correct": 40,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.912,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "flex_thumb:more bent": {
+   "emitted": 187,
+   "correct": 121,
+   "wrong": 0,
+   "unverifiable": 66,
+   "agreement": 0.647,
+   "agreement_ci95": [
+    0.576,
+    0.712
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.02
+   ]
+  },
+  "palm_faces_more": {
+   "emitted": 200,
+   "correct": 156,
+   "wrong": 44,
+   "unverifiable": 0,
+   "agreement": 0.78,
+   "agreement_ci95": [
+    0.718,
+    0.832
+   ],
+   "wrong_rate": 0.22,
+   "wrong_ci95": [
+    0.168,
+    0.282
+   ]
+  },
+  "thumb_index_gap:closer to index": {
+   "emitted": 16,
+   "correct": 13,
+   "wrong": 0,
+   "unverifiable": 3,
+   "agreement": 0.812,
+   "agreement_ci95": [
+    0.57,
+    0.934
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.194
+   ]
+  },
+  "thumb_index_gap:further from index": {
+   "emitted": 17,
+   "correct": 17,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.816,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.184
+   ]
+  }
+ },
+ "ambiguous_samples_not_gated": {
+  "finger_spread:more spread": {
+   "emitted": 1,
+   "correct": 1,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.207,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.793
+   ]
+  },
+  "fingers_point_more": {
+   "emitted": 14,
+   "correct": 3,
+   "wrong": 2,
+   "unverifiable": 9,
+   "agreement": 0.214,
+   "agreement_ci95": [
+    0.076,
+    0.476
+   ],
+   "wrong_rate": 0.143,
+   "wrong_ci95": [
+    0.04,
+    0.399
+   ]
+  },
+  "flex_index:more bent": {
+   "emitted": 2,
+   "correct": 0,
+   "wrong": 1,
+   "unverifiable": 1,
+   "agreement": 0.0,
+   "agreement_ci95": [
+    0.0,
+    0.658
+   ],
+   "wrong_rate": 0.5,
+   "wrong_ci95": [
+    0.095,
+    0.905
+   ]
+  },
+  "flex_pinky:more bent": {
+   "emitted": 1,
+   "correct": 0,
+   "wrong": 0,
+   "unverifiable": 1,
+   "agreement": 0.0,
+   "agreement_ci95": [
+    0.0,
+    0.793
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.793
+   ]
+  },
+  "flex_thumb:more bent": {
+   "emitted": 6,
+   "correct": 0,
+   "wrong": 0,
+   "unverifiable": 6,
+   "agreement": 0.0,
+   "agreement_ci95": [
+    0.0,
+    0.39
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.39
+   ]
+  },
+  "palm_faces_more": {
+   "emitted": 24,
+   "correct": 15,
+   "wrong": 9,
+   "unverifiable": 0,
+   "agreement": 0.625,
+   "agreement_ci95": [
+    0.427,
+    0.788
+   ],
+   "wrong_rate": 0.375,
+   "wrong_ci95": [
+    0.212,
+    0.573
+   ]
+  },
+  "thumb_index_gap:closer to index": {
+   "emitted": 3,
+   "correct": 3,
+   "wrong": 0,
+   "unverifiable": 0,
+   "agreement": 1.0,
+   "agreement_ci95": [
+    0.438,
+    1.0
+   ],
+   "wrong_rate": 0.0,
+   "wrong_ci95": [
+    0.0,
+    0.562
+   ]
+  },
+  "thumb_index_gap:further from index": {
+   "emitted": 1,
+   "correct": 0,
+   "wrong": 1,
+   "unverifiable": 0,
+   "agreement": 0.0,
+   "agreement_ci95": [
+    0.0,
+    0.793
+   ],
+   "wrong_rate": 1.0,
+   "wrong_ci95": [
+    0.207,
+    1.0
+   ]
+  }
+ },
+ "by_hand_display": {
+  "finger_spread:closer together | dominant": {
+   "correct": 14
+  },
+  "finger_spread:more spread | dominant": {
+   "correct": 114,
+   "unverifiable": 1
+  },
+  "finger_spread:more spread | nondominant": {
+   "unverifiable": 6,
+   "correct": 37
+  },
+  "fingers_point_more | dominant": {
+   "correct": 24,
+   "wrong": 33,
+   "unverifiable": 15
+  },
+  "fingers_point_more | nondominant": {
+   "correct": 17,
+   "wrong": 1
+  },
+  "flex_index:more bent | dominant": {
+   "correct": 209,
+   "unverifiable": 11,
+   "wrong": 3
+  },
+  "flex_index:more bent | nondominant": {
+   "correct": 48,
+   "unverifiable": 4
+  },
+  "flex_index:straighter | dominant": {
+   "correct": 38
+  },
+  "flex_index:straighter | nondominant": {
+   "correct": 17
+  },
+  "flex_middle:more bent | dominant": {
+   "correct": 106
+  },
+  "flex_middle:more bent | nondominant": {
+   "correct": 24
+  },
+  "flex_middle:straighter | dominant": {
+   "correct": 18
+  },
+  "flex_middle:straighter | nondominant": {
+   "correct": 3
+  },
+  "flex_pinky:more bent | dominant": {
+   "correct": 105
+  },
+  "flex_pinky:more bent | nondominant": {
+   "correct": 26,
+   "unverifiable": 6
+  },
+  "flex_pinky:straighter | dominant": {
+   "correct": 15
+  },
+  "flex_pinky:straighter | nondominant": {
+   "correct": 13
+  },
+  "flex_ring:more bent | dominant": {
+   "correct": 103
+  },
+  "flex_ring:more bent | nondominant": {
+   "correct": 25
+  },
+  "flex_ring:straighter | dominant": {
+   "correct": 25
+  },
+  "flex_ring:straighter | nondominant": {
+   "correct": 10
+  },
+  "flex_thumb:more bent | dominant": {
+   "correct": 98,
+   "unverifiable": 53
+  },
+  "flex_thumb:more bent | nondominant": {
+   "correct": 23
+  },
+  "palm_faces_more | dominant": {
+   "correct": 110,
+   "wrong": 30
+  },
+  "palm_faces_more | nondominant": {
+   "wrong": 14,
+   "correct": 46
+  },
+  "thumb_index_gap:closer to index | dominant": {
+   "correct": 7,
+   "unverifiable": 3
+  },
+  "thumb_index_gap:further from index | dominant": {
+   "correct": 8
+  },
+  "thumb_index_gap:further from index | nondominant": {
+   "correct": 4
+  }
+ },
+ "exclusions": {
+  "ambiguous: no hint produced": 122,
+  "clear: no hint produced": 114
+ },
+ "hints_on_correct_samples": {
+  "real | dominant": {
+   "samples": 36,
+   "hints": {
+    "flex_thumb:more bent": 6,
+    "flex_index:more bent": 4,
+    "fingers_point_more": 4,
+    "thumb_index_gap:closer to index": 2
+   }
+  },
+  "real | nondominant": {
+   "samples": 12,
+   "hints": {
+    "finger_spread:more spread": 1,
+    "thumb_index_gap:further from index": 1,
+    "flex_index:more bent": 2,
+    "flex_pinky:more bent": 1
+   }
+  },
+  "timewarp | dominant": {
+   "samples": 72,
+   "hints": {
+    "flex_thumb:more bent": 8,
+    "flex_index:more bent": 8,
+    "flex_ring:more bent": 1,
+    "fingers_point_more": 7,
+    "thumb_index_gap:closer to index": 3,
+    "flex_pinky:more bent": 1
+   }
+  },
+  "timewarp | nondominant": {
+   "samples": 24,
+   "hints": {
+    "finger_spread:more spread": 2,
+    "thumb_index_gap:further from index": 2,
+    "flex_index:more bent": 4,
+    "flex_pinky:more bent": 2
+   }
+  }
+ },
+ "tcn_error_type_cross_check": {
+  "finger_spread:closer together": {
+   "inconsistent": 14
+  },
+  "finger_spread:more spread": {
+   "inconsistent": 114,
+   "consistent": 44
+  },
+  "fingers_point_more": {
+   "consistent": 90
+  },
+  "flex_index:more bent": {
+   "consistent": 272,
+   "inconsistent": 3
+  },
+  "flex_index:straighter": {
+   "consistent": 55
+  },
+  "flex_middle:more bent": {
+   "consistent": 130
+  },
+  "flex_middle:straighter": {
+   "consistent": 21
+  },
+  "flex_pinky:more bent": {
+   "consistent": 130,
+   "inconsistent": 7
+  },
+  "flex_pinky:straighter": {
+   "consistent": 28
+  },
+  "flex_ring:more bent": {
+   "consistent": 126,
+   "inconsistent": 2
+  },
+  "flex_ring:straighter": {
+   "consistent": 35
+  },
+  "flex_thumb:more bent": {
+   "consistent": 157,
+   "inconsistent": 17
+  },
+  "palm_faces_more": {
+   "consistent": 200
+  },
+  "thumb_index_gap:closer to index": {
+   "inconsistent": 7,
+   "consistent": 3
+  },
+  "thumb_index_gap:further from index": {
+   "inconsistent": 12
+  }
+ },
+ "passing_hint_types": [
+  "finger_spread:more spread",
+  "flex_index:more bent",
+  "flex_index:straighter",
+  "flex_middle:more bent",
+  "flex_middle:straighter",
+  "flex_pinky:more bent",
+  "flex_pinky:straighter",
+  "flex_ring:more bent",
+  "flex_ring:straighter"
+ ],
+ "hint_types_never_emitted_in_display_condition": []
+}

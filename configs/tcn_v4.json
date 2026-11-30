@@ -1,0 +1,49 @@
+{
+ "name": "tcn_v4",
+ "model": {
+  "C": 32,
+  "sign_dim": 16,
+  "dilations": [
+   1,
+   2,
+   4
+  ],
+  "dropout": 0.2
+ },
+ "optim": {
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "max_epochs": 40,
+  "patience": 10,
+  "grad_clip": 5.0
+ },
+ "sampling": {
+  "correct_share": 0.25,
+  "mismatch_share": 0.25
+ },
+ "augment": {
+  "speed_range": [
+   1.0,
+   1.0
+  ],
+  "drop_frac": 0.05,
+  "noise": 0.05,
+  "signer_shift": {
+   "kappa": 1.0,
+   "prob": 0.8
+  }
+ },
+ "loss_weights": {
+  "clip": 1.0,
+  "frame": 0.5,
+  "severity": 0.25,
+  "error_type": 0.25,
+  "match": 1.0
+ },
+ "movement_mode": "v3",
+ "threads": 4,
+ "select_on": "val_auroc",
+ "natural": true,
+ "dtw_retime": true
+}
