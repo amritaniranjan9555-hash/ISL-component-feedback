@@ -1,0 +1,159 @@
+{
+ "measure": "movement_dtw_v3",
+ "scheme": "merged5",
+ "ratio": 2.0,
+ "source_clips": 174,
+ "measurable_source_clips": 163,
+ "min_ref_frames": 5,
+ "min_att_frames": 5,
+ "C1_timewarp_below_2": {
+  "rate": 0.9444444444444444,
+  "ci95": [
+   0.9072084962673302,
+   0.9744617444730347
+  ],
+  "n": 288,
+  "required": 0.95,
+  "pass": false
+ },
+ "C2_amplitude_s3_clear": {
+  "rate": 0.9447852760736196,
+  "ci95": [
+   0.9141104294478528,
+   0.9723926380368099
+  ],
+  "n": 326,
+  "required": 0.8,
+  "pass": true
+ },
+ "C1_per_descriptor_share_below_2": {
+  "extent": 0.9548611111111112,
+  "path": 0.9583333333333334,
+  "shape": 0.9930555555555556
+ },
+ "per_sign": {
+  "Alright": {
+   "measurable": "18/18",
+   "C1": 0.9655172413793104,
+   "C2": 0.9444444444444444
+  },
+  "Good Morning": {
+   "measurable": "18/19",
+   "C1": 0.9714285714285714,
+   "C2": 1.0
+  },
+  "Good afternoon": {
+   "measurable": "21/22",
+   "C1": 0.9736842105263158,
+   "C2": 1.0
+  },
+  "Good evening": {
+   "measurable": "18/21",
+   "C1": 1.0,
+   "C2": 0.9444444444444444
+  },
+  "Good night": {
+   "measurable": "18/18",
+   "C1": 0.8387096774193549,
+   "C2": 0.75
+  },
+  "Hello": {
+   "measurable": "18/19",
+   "C1": 0.9714285714285714,
+   "C2": 1.0
+  },
+  "How are you": {
+   "measurable": "19/21",
+   "C1": 0.7666666666666667,
+   "C2": 1.0
+  },
+  "Pleased": {
+   "measurable": "16/17",
+   "C1": 1.0,
+   "C2": 0.84375
+  },
+  "Thank you": {
+   "measurable": "17/19",
+   "C1": 1.0,
+   "C2": 1.0
+  }
+ },
+ "per_type": {
+  "dominant.movement | amplitude_large.s1": {
+   "clear": 98,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | amplitude_large.s2": {
+   "clear": 138,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | amplitude_large.s3": {
+   "clear": 148,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | amplitude_small.s1": {
+   "clear": 130,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | amplitude_small.s2": {
+   "clear": 150,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | amplitude_small.s3": {
+   "clear": 160,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | direction.s1": {
+   "clear": 135,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | direction.s2": {
+   "clear": 143,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | direction.s3": {
+   "clear": 152,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | repeat.s2": {
+   "clear": 157,
+   "n": 163,
+   "unmeasured": 1
+  },
+  "dominant.movement | truncate.s1": {
+   "clear": 123,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | truncate.s2": {
+   "clear": 153,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "dominant.movement | truncate.s3": {
+   "clear": 159,
+   "n": 163,
+   "unmeasured": 3
+  },
+  "positive | timewarp0.75": {
+   "clear": 10,
+   "n": 163,
+   "unmeasured": 36
+  },
+  "positive | timewarp1.33": {
+   "clear": 6,
+   "n": 163,
+   "unmeasured": 2
+  }
+ },
+ "accepted": false
+}

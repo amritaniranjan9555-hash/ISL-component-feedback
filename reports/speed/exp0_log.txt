@@ -1,0 +1,41 @@
+python 3.9.21, numpy 1.26.4, torch 2.8.0+cpu
+config sha256 2d121372a5a86f3cd106723ba42f1a226c4ce363495816e554097697a7aca0a8
+git e2924d96501984f486e8e06b1500827ea0c871cc
+2026-11-21T10:16:26+00:00 fold 5 val sessions ['S1']: 36 evaluation clips; test sessions ['S6'] are refused by the guard
+2026-11-21T10:16:34+00:00 [1/36] Hello           MVI_9954: 21 clear errors
+2026-11-21T10:16:41+00:00 [2/36] Hello           MVI_9955: 20 clear errors
+2026-11-21T10:16:49+00:00 [3/36] Hello           MVI_9956: 21 clear errors
+2026-11-21T10:16:56+00:00 [4/36] Hello           MVI_9957: 19 clear errors
+2026-11-21T10:17:09+00:00 [5/36] How are you     MVI_9959: 38 clear errors
+2026-11-21T10:17:21+00:00 [6/36] How are you     MVI_9960: 34 clear errors
+2026-11-21T10:17:33+00:00 [7/36] How are you     MVI_9961: 35 clear errors
+2026-11-21T10:17:46+00:00 [8/36] How are you     MVI_9962: 39 clear errors
+2026-11-21T10:17:55+00:00 [9/36] Alright         MVI_9963: 27 clear errors
+2026-11-21T10:18:06+00:00 [10/36] Alright         MVI_9964: 31 clear errors
+2026-11-21T10:18:17+00:00 [11/36] Alright         MVI_9965: 31 clear errors
+2026-11-21T10:18:28+00:00 [12/36] Alright         MVI_9966: 34 clear errors
+2026-11-21T10:18:35+00:00 [13/36] Good Morning    MVI_9968: 18 clear errors
+2026-11-21T10:18:42+00:00 [14/36] Good Morning    MVI_9969: 18 clear errors
+2026-11-21T10:18:49+00:00 [15/36] Good Morning    MVI_9970: 18 clear errors
+2026-11-21T10:18:56+00:00 [16/36] Good Morning    MVI_9971: 17 clear errors
+2026-11-21T10:19:04+00:00 [17/36] Good afternoon  MVI_9972: 22 clear errors
+2026-11-21T10:19:11+00:00 [18/36] Good afternoon  MVI_9973: 22 clear errors
+2026-11-21T10:19:19+00:00 [19/36] Good afternoon  MVI_9974: 22 clear errors
+2026-11-21T10:19:27+00:00 [20/36] Good afternoon  MVI_9975: 22 clear errors
+2026-11-21T10:19:35+00:00 [21/36] Good evening    MVI_9976: 22 clear errors
+2026-11-21T10:19:43+00:00 [22/36] Good evening    MVI_9977: 22 clear errors
+2026-11-21T10:19:52+00:00 [23/36] Good evening    MVI_9978: 22 clear errors
+2026-11-21T10:19:59+00:00 [24/36] Good evening    MVI_9979: 22 clear errors
+2026-11-21T10:20:07+00:00 [25/36] Good night      MVI_9980: 19 clear errors
+2026-11-21T10:20:13+00:00 [26/36] Good night      MVI_9981: 17 clear errors
+2026-11-21T10:20:20+00:00 [27/36] Good night      MVI_9982: 18 clear errors
+2026-11-21T10:20:27+00:00 [28/36] Good night      MVI_9983: 19 clear errors
+2026-11-21T10:20:39+00:00 [29/36] Thank you       MVI_9984: 37 clear errors
+2026-11-21T10:20:51+00:00 [30/36] Thank you       MVI_9985: 36 clear errors
+2026-11-21T10:21:04+00:00 [31/36] Thank you       MVI_9986: 37 clear errors
+2026-11-21T10:21:16+00:00 [32/36] Thank you       MVI_9987: 36 clear errors
+2026-11-21T10:21:23+00:00 [33/36] Pleased         MVI_9988: 19 clear errors
+2026-11-21T10:21:30+00:00 [34/36] Pleased         MVI_9989: 18 clear errors
+2026-11-21T10:21:36+00:00 [35/36] Pleased         MVI_9990: 18 clear errors
+2026-11-21T10:21:44+00:00 [36/36] Pleased         MVI_9991: 19 clear errors
+2026-11-21T10:22:11+00:00 done in 345 s; results sha256 (excl. latency) d7c3931fb8fea495

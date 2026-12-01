@@ -1,0 +1,447 @@
+{
+ "scheme": "loso6",
+ "ratio": 2.0,
+ "source_clips": 173,
+ "C1_timewarp_below_2": {
+  "rate": 0.4648318042813456,
+  "ci95": [
+   0.4049079754601227,
+   0.526185975609756
+  ],
+  "n": 327,
+  "required": 0.95,
+  "pass": false
+ },
+ "C2_amplitude_s3_clear": {
+  "rate": 0.6791907514450867,
+  "ci95": [
+   0.6271676300578035,
+   0.7312138728323699
+  ],
+  "n": 346,
+  "required": 0.8,
+  "pass": false
+ },
+ "C1_per_descriptor_share_below_2": {
+  "extent": 0.746177370030581,
+  "path_length": 0.7370030581039755,
+  "duration": 0.6085626911314985,
+  "direction": 0.8269230769230769
+ },
+ "per_sign": {
+  "Alright": {
+   "C1": 0.6285714285714286,
+   "C2": 0.5789473684210527
+  },
+  "Good Morning": {
+   "C1": 0.5,
+   "C2": 0.7631578947368421
+  },
+  "Good afternoon": {
+   "C1": 0.4418604651162791,
+   "C2": 0.8409090909090909
+  },
+  "Good evening": {
+   "C1": 0.5263157894736842,
+   "C2": 0.3333333333333333
+  },
+  "Good night": {
+   "C1": 0.17647058823529413,
+   "C2": 0.5833333333333334
+  },
+  "Hello": {
+   "C1": 0.5555555555555556,
+   "C2": 0.7368421052631579
+  },
+  "How are you": {
+   "C1": 0.6060606060606061,
+   "C2": 0.7777777777777778
+  },
+  "Pleased": {
+   "C1": 0.1875,
+   "C2": 0.6111111111111112
+  },
+  "Thank you": {
+   "C1": 0.5263157894736842,
+   "C2": 0.8947368421052632
+  }
+ },
+ "per_type": {
+  "dominant.handshape | curl_fingers.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | curl_fingers.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | curl_fingers.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | curl_index.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | curl_index.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | curl_index.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | spread_fingers.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | spread_fingers.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | spread_fingers.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | straighten_fingers.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | straighten_fingers.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | straighten_fingers.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | thumb_tuck.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | thumb_tuck.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.handshape | thumb_tuck.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.location | shift_down.s1": {
+   "clear": 52,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.location | shift_down.s2": {
+   "clear": 83,
+   "n": 173,
+   "unmeasured": 12
+  },
+  "dominant.location | shift_down.s3": {
+   "clear": 103,
+   "n": 173,
+   "unmeasured": 11
+  },
+  "dominant.location | shift_inward.s1": {
+   "clear": 44,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.location | shift_inward.s2": {
+   "clear": 74,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.location | shift_inward.s3": {
+   "clear": 95,
+   "n": 173,
+   "unmeasured": 10
+  },
+  "dominant.location | shift_outward.s1": {
+   "clear": 54,
+   "n": 173,
+   "unmeasured": 11
+  },
+  "dominant.location | shift_outward.s2": {
+   "clear": 85,
+   "n": 173,
+   "unmeasured": 10
+  },
+  "dominant.location | shift_outward.s3": {
+   "clear": 102,
+   "n": 173,
+   "unmeasured": 11
+  },
+  "dominant.location | shift_up.s1": {
+   "clear": 47,
+   "n": 173,
+   "unmeasured": 7
+  },
+  "dominant.location | shift_up.s2": {
+   "clear": 65,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.location | shift_up.s3": {
+   "clear": 74,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.movement | amplitude_large.s1": {
+   "clear": 88,
+   "n": 173,
+   "unmeasured": 7
+  },
+  "dominant.movement | amplitude_large.s2": {
+   "clear": 106,
+   "n": 173,
+   "unmeasured": 7
+  },
+  "dominant.movement | amplitude_large.s3": {
+   "clear": 117,
+   "n": 173,
+   "unmeasured": 7
+  },
+  "dominant.movement | amplitude_small.s1": {
+   "clear": 113,
+   "n": 173,
+   "unmeasured": 16
+  },
+  "dominant.movement | amplitude_small.s2": {
+   "clear": 122,
+   "n": 173,
+   "unmeasured": 21
+  },
+  "dominant.movement | amplitude_small.s3": {
+   "clear": 118,
+   "n": 173,
+   "unmeasured": 25
+  },
+  "dominant.movement | direction.s1": {
+   "clear": 144,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.movement | direction.s2": {
+   "clear": 146,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.movement | direction.s3": {
+   "clear": 163,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.movement | repeat.s2": {
+   "clear": 152,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.movement | truncate.s1": {
+   "clear": 124,
+   "n": 173,
+   "unmeasured": 8
+  },
+  "dominant.movement | truncate.s2": {
+   "clear": 126,
+   "n": 173,
+   "unmeasured": 9
+  },
+  "dominant.movement | truncate.s3": {
+   "clear": 118,
+   "n": 173,
+   "unmeasured": 22
+  },
+  "dominant.orientation | flex_wrist.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | flex_wrist.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | flex_wrist.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_neg.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_neg.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_neg.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_pos.s1": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_pos.s2": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "dominant.orientation | rotate_forearm_pos.s3": {
+   "clear": 0,
+   "n": 173,
+   "unmeasured": 6
+  },
+  "nondominant.handshape | curl_fingers.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | curl_fingers.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | curl_index.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | curl_index.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | spread_fingers.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | spread_fingers.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | straighten_fingers.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | straighten_fingers.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | thumb_tuck.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.handshape | thumb_tuck.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_down.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_down.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_inward.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_inward.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_outward.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_outward.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_up.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.location | shift_up.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | flex_wrist.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | flex_wrist.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | rotate_forearm_neg.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | rotate_forearm_neg.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | rotate_forearm_pos.s2": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "nondominant.orientation | rotate_forearm_pos.s3": {
+   "clear": 0,
+   "n": 55,
+   "unmeasured": 2
+  },
+  "positive | timewarp0.75": {
+   "clear": 93,
+   "n": 173,
+   "unmeasured": 11
+  },
+  "positive | timewarp1.33": {
+   "clear": 82,
+   "n": 173,
+   "unmeasured": 8
+  }
+ },
+ "accepted": false
+}

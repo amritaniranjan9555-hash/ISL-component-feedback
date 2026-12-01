@@ -1,0 +1,334 @@
+{
+ "sign": "Thank you",
+ "hand": "right",
+ "references": {
+  "MVI_0006": "S4",
+  "MVI_0007": "S4",
+  "MVI_0008": "S4",
+  "MVI_0058": "S5",
+  "MVI_0059": "S5",
+  "MVI_0060": "S5",
+  "MVI_0060_": "S2",
+  "MVI_0061": "S2",
+  "MVI_0062": "S2",
+  "MVI_0063": "S2",
+  "MVI_0111": "S6",
+  "MVI_9948": "S3",
+  "MVI_9949": "S3",
+  "MVI_9950": "S3",
+  "MVI_9951": "S3",
+  "MVI_9984": "S1",
+  "MVI_9985": "S1",
+  "MVI_9986": "S1",
+  "MVI_9987": "S1"
+ },
+ "variants": {
+  "handshape": {
+   "references_flagged": {
+    "baseline": [
+     "MVI_0062",
+     "MVI_0063",
+     "MVI_0111"
+    ],
+    "session_min": [
+     "MVI_0062",
+     "MVI_0111"
+    ]
+   },
+   "other_sign_outside_rate": {
+    "baseline": 0.8875,
+    "session_min": 0.68125
+   },
+   "n_other": 160
+  },
+  "location": {
+   "references_flagged": {
+    "baseline": [
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063"
+    ],
+    "session_min": [
+     "MVI_0061",
+     "MVI_0063"
+    ]
+   },
+   "other_sign_outside_rate": {
+    "baseline": 0.73125,
+    "session_min": 0.575
+   },
+   "n_other": 160
+  },
+  "movement": {
+   "references_flagged": {
+    "baseline": [
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063",
+     "MVI_0111"
+    ],
+    "session_min": [
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063",
+     "MVI_0111"
+    ]
+   },
+   "other_sign_outside_rate": {
+    "baseline": 0.46875,
+    "session_min": 0.36875
+   },
+   "n_other": 160
+  },
+  "orientation": {
+   "references_flagged": {
+    "baseline": [
+     "MVI_0062",
+     "MVI_0063"
+    ],
+    "session_min": [
+     "MVI_0006",
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063",
+     "MVI_9984"
+    ]
+   },
+   "other_sign_outside_rate": {
+    "baseline": 0.9487179487179487,
+    "session_min": 0.9423076923076923
+   },
+   "n_other": 156
+  },
+  "movement_core": {
+   "references_flagged": {
+    "baseline": [
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063"
+    ],
+    "session_min": [
+     "MVI_0061",
+     "MVI_0062",
+     "MVI_0063"
+    ]
+   },
+   "other_sign_outside_rate": {
+    "baseline": 0.14634146341463414,
+    "session_min": 0.15853658536585366
+   },
+   "n_other": 164
+  }
+ },
+ "movement": {
+  "separation": {
+   "movement": {
+    "auc_median": 0.8394736842105263,
+    "auc_session_min": 0.8269736842105263
+   },
+   "movement_core": {
+    "auc_median": 0.613607188703466,
+    "auc_session_min": 0.5625802310654685
+   },
+   "handshape": {
+    "auc_median": 0.9572368421052632,
+    "auc_session_min": 0.9407894736842105
+   },
+   "location": {
+    "auc_median": 0.9529605263157894,
+    "auc_session_min": 0.9391447368421053
+   },
+   "orientation": {
+    "auc_median": 0.9841430499325237,
+    "auc_session_min": 0.9689608636977058
+   }
+  },
+  "depth_vs_image_plane": [
+   {
+    "ref": "MVI_0006",
+    "core_depth_range_sw": 0.21110618114471436,
+    "core_xy_extent_sw": 0.3688214594485071
+   },
+   {
+    "ref": "MVI_0007",
+    "core_depth_range_sw": 0.1708923578262329,
+    "core_xy_extent_sw": 0.3114644963352233
+   },
+   {
+    "ref": "MVI_0008",
+    "core_depth_range_sw": 0.09807068109512329,
+    "core_xy_extent_sw": 0.30866305282708806
+   },
+   {
+    "ref": "MVI_0058",
+    "core_depth_range_sw": 0.1856418251991272,
+    "core_xy_extent_sw": 0.5599378762065769
+   },
+   {
+    "ref": "MVI_0059",
+    "core_depth_range_sw": 0.18454033136367798,
+    "core_xy_extent_sw": 0.5384750027507706
+   },
+   {
+    "ref": "MVI_0060",
+    "core_depth_range_sw": 0.1811666488647461,
+    "core_xy_extent_sw": 0.46721344108980767
+   },
+   {
+    "ref": "MVI_0060_",
+    "core_depth_range_sw": 0.12573349475860596,
+    "core_xy_extent_sw": 0.42529231644211524
+   },
+   {
+    "ref": "MVI_0061",
+    "core_depth_range_sw": 0.14246928691864014,
+    "core_xy_extent_sw": 0.4218877234867231
+   },
+   {
+    "ref": "MVI_0062",
+    "core_depth_range_sw": 0.1888989806175232,
+    "core_xy_extent_sw": 1.0041028178228562
+   },
+   {
+    "ref": "MVI_0063",
+    "core_depth_range_sw": 0.1359049677848816,
+    "core_xy_extent_sw": 0.9745503259205219
+   },
+   {
+    "ref": "MVI_0111",
+    "core_depth_range_sw": 0.8704527616500854,
+    "core_xy_extent_sw": 0.25710833097765223
+   },
+   {
+    "ref": "MVI_9948",
+    "core_depth_range_sw": 0.08321136236190796,
+    "core_xy_extent_sw": 0.534051511585564
+   },
+   {
+    "ref": "MVI_9949",
+    "core_depth_range_sw": 0.1686614751815796,
+    "core_xy_extent_sw": 0.5127529746559237
+   },
+   {
+    "ref": "MVI_9950",
+    "core_depth_range_sw": 0.11835193634033203,
+    "core_xy_extent_sw": 0.4521091214807913
+   },
+   {
+    "ref": "MVI_9951",
+    "core_depth_range_sw": 0.16070139408111572,
+    "core_xy_extent_sw": 0.4402168926369016
+   },
+   {
+    "ref": "MVI_9984",
+    "core_depth_range_sw": 0.1514989137649536,
+    "core_xy_extent_sw": 0.5186760896254663
+   },
+   {
+    "ref": "MVI_9985",
+    "core_depth_range_sw": 0.100516676902771,
+    "core_xy_extent_sw": 0.37608769973653927
+   },
+   {
+    "ref": "MVI_9986",
+    "core_depth_range_sw": 0.19193673133850098,
+    "core_xy_extent_sw": 0.3909955118313069
+   },
+   {
+    "ref": "MVI_9987",
+    "core_depth_range_sw": 0.1107589602470398,
+    "core_xy_extent_sw": 0.43137047897125846
+   }
+  ],
+  "median_core_depth_range_sw": 0.16070139408111572,
+  "median_core_xy_extent_sw": 0.4402168926369016
+ },
+ "close_within": {
+  "assessed_hand_components": 24,
+  "agreement_3_bands": 15,
+  "agreement_2_bands": 24,
+  "flips": [
+   {
+    "case": "MVI_9986 right/movement",
+    "converted": 0.08843644863594446,
+    "preprocessed": 0.07683647402907383,
+    "distance_from_typical_iqr": [
+     0.14,
+     0.15
+    ]
+   },
+   {
+    "case": "MVI_9986 right/orientation",
+    "converted": 22.12233422120486,
+    "preprocessed": 17.23153944647185,
+    "distance_from_typical_iqr": [
+     0.27,
+     0.53
+    ]
+   },
+   {
+    "case": "MVI_9986 left/handshape",
+    "converted": 0.7524173273988887,
+    "preprocessed": 0.6207251445400375,
+    "distance_from_typical_iqr": [
+     0.12,
+     0.38
+    ]
+   },
+   {
+    "case": "MVI_9986 left/orientation",
+    "converted": 23.78338613071093,
+    "preprocessed": 17.384359171658176,
+    "distance_from_typical_iqr": [
+     0.31,
+     0.79
+    ]
+   },
+   {
+    "case": "MVI_0060 right/orientation",
+    "converted": 21.083886730776214,
+    "preprocessed": 18.57961368328359,
+    "distance_from_typical_iqr": [
+     0.1,
+     0.31
+    ]
+   },
+   {
+    "case": "MVI_9949 right/handshape",
+    "converted": 0.7861095472607053,
+    "preprocessed": 0.8207723596747754,
+    "distance_from_typical_iqr": [
+     0.19,
+     0.07
+    ]
+   },
+   {
+    "case": "MVI_9949 right/movement",
+    "converted": 0.07289680585328029,
+    "preprocessed": 0.08395853691921604,
+    "distance_from_typical_iqr": [
+     0.24,
+     0.03
+    ]
+   },
+   {
+    "case": "MVI_9949 right/orientation",
+    "converted": 24.332859551456636,
+    "preprocessed": 20.30385593607664,
+    "distance_from_typical_iqr": [
+     0.64,
+     0.03
+    ]
+   },
+   {
+    "case": "MVI_9949 left/movement",
+    "converted": 0.09155458752879975,
+    "preprocessed": 0.10611748973614377,
+    "distance_from_typical_iqr": [
+     0.22,
+     0.0
+    ]
+   }
+  ]
+ }
+}

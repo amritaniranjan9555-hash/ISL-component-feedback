@@ -1,0 +1,237 @@
+{
+ "scheme": "loso6",
+ "configs": {
+  "tcn_v3": {
+   "none": {
+    "any": [
+     0.3873,
+     173
+    ],
+    "dominant.handshape": [
+     0.0983,
+     173
+    ],
+    "dominant.location": [
+     0.1734,
+     173
+    ],
+    "dominant.movement": [
+     null,
+     0
+    ],
+    "dominant.orientation": [
+     0.0925,
+     173
+    ],
+    "nondominant.handshape": [
+     0.0685,
+     146
+    ],
+    "nondominant.location": [
+     0.1096,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0548,
+     146
+    ]
+   },
+   "timewarp0.75": {
+    "any": [
+     0.4046,
+     173
+    ],
+    "dominant.handshape": [
+     0.1214,
+     173
+    ],
+    "dominant.location": [
+     0.1561,
+     173
+    ],
+    "dominant.movement": [
+     null,
+     0
+    ],
+    "dominant.orientation": [
+     0.104,
+     173
+    ],
+    "nondominant.handshape": [
+     0.0753,
+     146
+    ],
+    "nondominant.location": [
+     0.1233,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0548,
+     146
+    ]
+   },
+   "timewarp1.33": {
+    "any": [
+     0.4162,
+     173
+    ],
+    "dominant.handshape": [
+     0.0925,
+     173
+    ],
+    "dominant.location": [
+     0.1618,
+     173
+    ],
+    "dominant.movement": [
+     null,
+     0
+    ],
+    "dominant.orientation": [
+     0.104,
+     173
+    ],
+    "nondominant.handshape": [
+     0.0822,
+     146
+    ],
+    "nondominant.location": [
+     0.1027,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0753,
+     146
+    ]
+   }
+  },
+  "tcn_v4": {
+   "none": {
+    "any": [
+     0.3988,
+     173
+    ],
+    "dominant.handshape": [
+     0.1387,
+     173
+    ],
+    "dominant.location": [
+     0.1387,
+     173
+    ],
+    "dominant.movement": [
+     0.0231,
+     173
+    ],
+    "dominant.orientation": [
+     0.104,
+     173
+    ],
+    "nondominant.handshape": [
+     0.089,
+     146
+    ],
+    "nondominant.location": [
+     0.0822,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0616,
+     146
+    ]
+   },
+   "timewarp0.75": {
+    "any": [
+     0.3815,
+     173
+    ],
+    "dominant.handshape": [
+     0.1272,
+     173
+    ],
+    "dominant.location": [
+     0.1272,
+     173
+    ],
+    "dominant.movement": [
+     0.0289,
+     173
+    ],
+    "dominant.orientation": [
+     0.0925,
+     173
+    ],
+    "nondominant.handshape": [
+     0.089,
+     146
+    ],
+    "nondominant.location": [
+     0.0822,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0479,
+     146
+    ]
+   },
+   "timewarp1.33": {
+    "any": [
+     0.4451,
+     173
+    ],
+    "dominant.handshape": [
+     0.1676,
+     173
+    ],
+    "dominant.location": [
+     0.1329,
+     173
+    ],
+    "dominant.movement": [
+     0.0058,
+     173
+    ],
+    "dominant.orientation": [
+     0.1156,
+     173
+    ],
+    "nondominant.handshape": [
+     0.089,
+     146
+    ],
+    "nondominant.location": [
+     0.089,
+     146
+    ],
+    "nondominant.movement": [
+     null,
+     0
+    ],
+    "nondominant.orientation": [
+     0.0685,
+     146
+    ]
+   }
+  }
+ }
+}

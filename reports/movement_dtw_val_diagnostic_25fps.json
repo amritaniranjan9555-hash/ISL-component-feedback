@@ -1,0 +1,63 @@
+{
+ "variant": "25fps",
+ "measurable": {
+  "real": [
+   174,
+   174
+  ],
+  "amplitude_small": [
+   346,
+   348
+  ],
+  "amplitude_large": [
+   348,
+   348
+  ],
+  "direction": [
+   348,
+   348
+  ],
+  "truncate": [
+   348,
+   348
+  ],
+  "repeat": [
+   174,
+   174
+  ]
+ },
+ "auroc": {
+  "extent": {
+   "amplitude_small": 0.6822221114876088,
+   "amplitude_large": 0.5769916765755054,
+   "direction": 0.49842284317611313,
+   "truncate": 0.68376767076232,
+   "repeat": 0.4866065530453164,
+   "all_errors": 0.5964921950789311
+  },
+  "path": {
+   "amplitude_small": 0.6757109162181915,
+   "amplitude_large": 0.5751998282467962,
+   "direction": 0.526489628748844,
+   "truncate": 0.6842631126965253,
+   "repeat": 0.6098559915444577,
+   "all_errors": 0.6147202134227004
+  },
+  "shape": {
+   "amplitude_small": 0.5462759949505017,
+   "amplitude_large": 0.5352672083498481,
+   "direction": 0.794969612894702,
+   "truncate": 0.6655188928524244,
+   "repeat": 0.6334720570749108,
+   "all_errors": 0.6353955375253549
+  },
+  "combined": {
+   "amplitude_small": 0.6735349810643811,
+   "amplitude_large": 0.5749686220108337,
+   "direction": 0.6583680142687276,
+   "truncate": 0.6766663363720439,
+   "repeat": 0.635817148896816,
+   "all_errors": 0.6447291060352177
+  }
+ }
+}

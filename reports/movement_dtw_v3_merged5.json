@@ -1,0 +1,159 @@
+{
+ "measure": "movement_dtw_v3",
+ "scheme": "merged5",
+ "ratio": 2.0,
+ "source_clips": 173,
+ "measurable_source_clips": 94,
+ "min_ref_frames": 5,
+ "min_att_frames": 5,
+ "C1_timewarp_below_2": {
+  "rate": 0.9681528662420382,
+  "ci95": [
+   0.9375,
+   0.9935483870967742
+  ],
+  "n": 157,
+  "required": 0.95,
+  "pass": true
+ },
+ "C2_amplitude_s3_clear": {
+  "rate": 0.9840425531914894,
+  "ci95": [
+   0.9574468085106383,
+   1.0
+  ],
+  "n": 188,
+  "required": 0.8,
+  "pass": true
+ },
+ "C1_per_descriptor_share_below_2": {
+  "extent": 0.9808917197452229,
+  "path": 0.9681528662420382,
+  "shape": 1.0
+ },
+ "per_sign": {
+  "Alright": {
+   "measurable": "9/19",
+   "C1": 0.9230769230769231,
+   "C2": 1.0
+  },
+  "Good Morning": {
+   "measurable": "13/19",
+   "C1": 1.0,
+   "C2": 1.0
+  },
+  "Good afternoon": {
+   "measurable": "15/22",
+   "C1": 0.9655172413793104,
+   "C2": 1.0
+  },
+  "Good evening": {
+   "measurable": "6/21",
+   "C1": 1.0,
+   "C2": 1.0
+  },
+  "Good night": {
+   "measurable": "4/18",
+   "C1": 0.8571428571428571,
+   "C2": 0.875
+  },
+  "Hello": {
+   "measurable": "16/19",
+   "C1": 1.0,
+   "C2": 1.0
+  },
+  "How are you": {
+   "measurable": "15/18",
+   "C1": 0.9259259259259259,
+   "C2": 0.9333333333333333
+  },
+  "Pleased": {
+   "measurable": "0/18",
+   "C1": null,
+   "C2": null
+  },
+  "Thank you": {
+   "measurable": "16/19",
+   "C1": 1.0,
+   "C2": 1.0
+  }
+ },
+ "per_type": {
+  "dominant.movement | amplitude_large.s1": {
+   "clear": 66,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | amplitude_large.s2": {
+   "clear": 76,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | amplitude_large.s3": {
+   "clear": 92,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | amplitude_small.s1": {
+   "clear": 71,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | amplitude_small.s2": {
+   "clear": 92,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | amplitude_small.s3": {
+   "clear": 93,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | direction.s1": {
+   "clear": 56,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | direction.s2": {
+   "clear": 81,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | direction.s3": {
+   "clear": 90,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | repeat.s2": {
+   "clear": 90,
+   "n": 94,
+   "unmeasured": 0
+  },
+  "dominant.movement | truncate.s1": {
+   "clear": 52,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | truncate.s2": {
+   "clear": 87,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "dominant.movement | truncate.s3": {
+   "clear": 93,
+   "n": 94,
+   "unmeasured": 1
+  },
+  "positive | timewarp0.75": {
+   "clear": 4,
+   "n": 94,
+   "unmeasured": 31
+  },
+  "positive | timewarp1.33": {
+   "clear": 1,
+   "n": 94,
+   "unmeasured": 0
+  }
+ },
+ "accepted": true
+}

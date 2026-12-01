@@ -1,0 +1,70 @@
+# ---- datasets and derived data (large; regenerate with the scripts) ----
+downloads/
+extracted/
+preprocessed/
+processed/
+landmarks/
+features/
+features_v2/
+dl2_data/
+reference_bank/
+learner_recordings/
+motion_output/
+demo_outputs/
+feedback_outputs/
+app_data/
+runs/
+checkpoints/
+
+# ---- MediaPipe model files and trained weights ----
+models/
+*.task
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ---- media and arrays ----
+*.mp4
+*.MOV
+*.mov
+*.avi
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+
+# ---- environments, caches, editors ----
+.venv/
+venv/
+envs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# ---- SLURM / run logs ----
+slurm-*.out
+reports/dl2_prep_*.out
+
+# per-item test outputs needed to reproduce the M5 report (small)
+!reports/tcn/*_items.npz
+
+# 25 fps re-run (derived)
+preprocessed_25fps/
+landmarks_25fps/
+features_v2_25fps/
+dl2_data_25fps/
+features_25fps/
+
+# ---- cluster job logs (kept locally, not published) ----
+**/slurm_*.out
+*.log
+reports/speed/v4/exp0_log.txt
+
+# ---- local documents ----
+*.docx

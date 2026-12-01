@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>ISL Sign Practice</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261201">
+</head>
+<body>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="brand" href="/" aria-label="ISL Sign Practice, start page">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>ISL Sign Practice</span>
+      </a>
+      <span class="pill pill-exp" title="Feedback may be inaccurate and is not validated teaching advice.">Experimental prototype</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================ UPLOAD ============================ -->
+    <section id="view-upload" class="view" aria-labelledby="up-title">
+      <div class="intro">
+        <h1 id="up-title">Practise a sign</h1>
+        <p>Record yourself signing once, upload the video, and compare it side by side with a reference signer.</p>
+      </div>
+
+      <form id="form" class="card upload" novalidate>
+        <fieldset>
+          <legend><span class="step">1</span> Choose a sign</legend>
+          <div id="sign-grid" class="sign-grid" role="radiogroup" aria-label="Sign">
+            <p class="muted">Loading signs…</p>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">2</span> Add your video</legend>
+          <label id="drop" class="drop" for="video">
+            <input id="video" name="video" type="file" class="sr-only"
+                   accept="video/*,.mov,.mp4,.m4v,.webm,.avi,.mkv">
+            <span class="drop-icon" aria-hidden="true"></span>
+            <span class="drop-main" id="drop-main">Drop a video here, or <span class="link">browse</span></span>
+            <span class="drop-sub" id="limits-hint"></span>
+          </label>
+          <p class="drop-sub">Sign with your right hand as the main hand: the reference signers in our dataset all sign right-handed.</p>
+        </fieldset>
+
+        <details class="info">
+          <summary>Recording tips</summary>
+          <ul>
+            <li>Landscape works best: the reference videos are landscape studio recordings. Portrait phone videos work, but results are less reliable.</li>
+            <li>Camera at chest height, about 1.5–2 m away, head to hips in view.</li>
+            <li>Plain background, light from the front.</li>
+            <li>Start with your hands resting, sign once at your usual pace, then rest again (about 2–6 seconds).</li>
+          </ul>
+        </details>
+
+        <div class="actions">
+          <button id="submit" class="btn btn-primary" type="submit" disabled>
+            <span class="spinner" aria-hidden="true"></span><span class="btn-label">Analyse my sign</span>
+          </button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- ============================ RESULT ============================ -->
+    <section id="view-result" class="view" hidden aria-labelledby="r-sign">
+      <div class="result-head">
+        <div>
+          <p class="eyebrow">Your attempt</p>
+          <h1 id="r-sign" tabindex="-1"></h1>
+          <p id="r-headline" class="headline"></p>
+        </div>
+        <button id="again" class="btn btn-ghost" type="button">New attempt</button>
+      </div>
+
+      <ul id="strip" class="strip" aria-label="Checks"></ul>
+
+      <div id="notice" class="notice" hidden role="alert">
+        <div class="notice-main">
+          <div>
+            <p class="notice-title" id="notice-title"></p>
+            <p class="notice-text" id="notice-text"></p>
+          </div>
+          <button id="notice-more-btn" class="btn btn-quiet" type="button" aria-expanded="false" aria-controls="notice-more">More information</button>
+        </div>
+        <div id="notice-more" class="notice-more" hidden>
+          <p class="notice-more-k">Why is the feedback hidden?</p>
+          <p id="notice-why"></p>
+          <p class="notice-more-k">What you can do</p>
+          <ul id="notice-todo"></ul>
+          <button id="notice-show" class="btn-link notice-show" type="button">Show the feedback anyway (it may be misleading for this video)</button>
+        </div>
+      </div>
+
+      <!-- comparison -->
+      <section class="compare card" aria-label="Compare with the reference signer">
+        <div class="stage" id="stage">
+          <figure class="vid">
+            <figcaption><span class="dot dot-you"></span>Your attempt</figcaption>
+            <div class="frame">
+              <video id="v-att" playsinline muted preload="auto"></video>
+              <canvas id="ov-att" class="lm-overlay" aria-hidden="true"></canvas>
+              <p id="v-att-msg" class="frame-msg" hidden></p>
+            </div>
+          </figure>
+          <figure class="vid" id="ref-fig">
+            <figcaption><span class="dot dot-ref"></span>Reference signer</figcaption>
+            <div class="frame">
+              <video id="v-ref" playsinline muted preload="auto"></video>
+              <canvas id="ov-ref" class="lm-overlay" aria-hidden="true"></canvas>
+              <p id="v-ref-msg" class="frame-msg" hidden></p>
+            </div>
+          </figure>
+        </div>
+
+        <div class="transport" id="transport">
+          <div class="transport-btns">
+            <button id="btn-play" class="btn btn-quiet" type="button" aria-pressed="false">
+              <span class="ico ico-play" aria-hidden="true"></span><span class="lbl">Play both</span></button>
+            <button id="btn-matched" class="btn btn-quiet" type="button" aria-pressed="false">
+              <span class="ico-txt" aria-hidden="true">⇄</span><span class="lbl">Matched slow-motion</span></button>
+            <button id="btn-track" class="btn btn-quiet" type="button" aria-pressed="true"
+                    title="Draw the body and hand points tracked in each video on top of the video">
+              <span class="ico-dot" aria-hidden="true"></span><span class="lbl">Show tracking</span></button>
+            <span class="step-btns">
+              <button id="btn-prev" class="btn btn-icon" type="button" aria-label="Previous frame">‹</button>
+              <button id="btn-next" class="btn btn-icon" type="button" aria-label="Next frame">›</button>
+            </span>
+          </div>
+          <div class="track-wrap">
+            <div class="track" id="track">
+              <div class="track-window" id="track-window"></div>
+              <div id="track-marks"></div>
+              <input id="scrub" type="range" min="0" max="0" value="0" step="1" aria-label="Moment in your video">
+            </div>
+            <p class="track-label" id="track-label"></p>
+          </div>
+        </div>
+
+        <p id="track-note" class="track-note" hidden></p>
+        <details class="info hands-wrap" id="hands-wrap">
+          <summary>Compare body and hand shapes side by side</summary>
+        <div class="hands" id="hands" hidden>
+          <div class="hands-head">
+            <p class="hands-title" id="hands-title">Body and hands at this moment</p>
+            <div class="seg" role="group" aria-label="Drawing options">
+              <span id="view-pick" class="seg-group">
+                <button type="button" class="seg-btn" data-view="body" aria-pressed="true">Body</button>
+                <button type="button" class="seg-btn" data-view="hand" aria-pressed="false">Hand close-up</button>
+              </span>
+              <span id="hand-pick" class="seg-group" hidden>
+                <button type="button" class="seg-btn" data-hand="dominant" aria-pressed="true">Dominant hand</button>
+                <button type="button" class="seg-btn" data-hand="nondominant" aria-pressed="false">Other hand</button>
+              </span>
+              <button type="button" class="seg-btn" id="overlay-btn" aria-pressed="false">Overlay</button>
+            </div>
+          </div>
+          <div class="hands-row body-row" id="body-row">
+            <figure class="hand-fig body-fig"><svg id="svg-body-you" viewBox="-2 -1.5 4 4.1" role="img" aria-label="Your body and hands"></svg>
+              <figcaption><span class="dot dot-you"></span>You</figcaption></figure>
+            <figure class="hand-fig body-fig"><svg id="svg-body-ref" viewBox="-2 -1.5 4 4.1" role="img" aria-label="Reference signer's body and hands"></svg>
+              <figcaption><span class="dot dot-ref"></span>Reference</figcaption></figure>
+            <figure class="hand-fig body-fig body-overlay" hidden><svg id="svg-body-both" viewBox="-2 -1.5 4 4.1" role="img" aria-label="Both bodies overlaid"></svg>
+              <figcaption><span class="dot dot-you"></span>You <span class="dot dot-ref"></span>Reference</figcaption></figure>
+          </div>
+          <div class="hands-row" id="hands-row" hidden>
+            <figure class="hand-fig"><svg id="svg-you" viewBox="-1.7 -1.7 3.4 3.4" role="img" aria-label="Your hand"></svg>
+              <figcaption><span class="dot dot-you"></span>You</figcaption></figure>
+            <figure class="hand-fig"><svg id="svg-ref" viewBox="-1.7 -1.7 3.4 3.4" role="img" aria-label="Reference signer's hand"></svg>
+              <figcaption><span class="dot dot-ref"></span>Reference</figcaption></figure>
+            <figure class="hand-fig hand-overlay" hidden><svg id="svg-both" viewBox="-1.7 -1.7 3.4 3.4" role="img" aria-label="Both hands overlaid"></svg>
+              <figcaption><span class="dot dot-you"></span>You <span class="dot dot-ref"></span>Reference</figcaption></figure>
+          </div>
+          <p class="fine" id="body-note">Drawn from the body and hand points tracked in each video. Both people are centred between the shoulders and scaled to the same shoulder width, so body size and distance to the camera do not matter. Faded parts are short moments where a hand was briefly lost, filled in from the frames just before and after.</p>
+          <p class="fine" id="hand-note" hidden>Drawn from the hand points tracked in each video, scaled to the same size. Hands differ naturally from person to person, so a difference in this drawing is not a judgement of your signing. Faded hands are short moments where the hand was briefly lost.</p>
+        </div>
+        </details>
+      </section>
+
+      <!-- feedback -->
+      <section class="feedback" id="feedback" aria-labelledby="fb-title">
+        <div class="section-head">
+          <h2 id="fb-title">Feedback on your signing</h2>
+          <span class="pill pill-exp">Experimental</span>
+        </div>
+        <p id="fb-gate" class="fb-gate" hidden></p>
+        <ul id="fb-list" class="fb-list"></ul>
+      </section>
+
+      <!-- secondary -->
+      <section class="more" aria-label="More information">
+        <details class="info not-checked" id="not-checked">
+          <summary>Movement and hand position (other than height) are not checked yet</summary>
+          <ul id="not-checked-list"></ul>
+        </details>
+        <p id="portrait-tip" class="tipline" hidden>Portrait video: the reference recordings are landscape, so results for portrait videos are less reliable. Landscape works best.</p>
+        <ul id="other-warnings" class="tipline-list"></ul>
+        <details class="info">
+          <summary>About signing pace</summary>
+          <div id="pace-details"></div>
+        </details>
+        <details class="info">
+          <summary>About this prototype</summary>
+          <p id="disclaimer-full"></p>
+          <ul id="limitations"></ul>
+        </details>
+        <details class="info dev">
+          <summary>Technical details (for teachers and developers)</summary>
+          <dl id="quality" class="kv"></dl>
+          <div id="dev-parts"></div>
+        </details>
+      </section>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Experimental prototype. Feedback may be inaccurate and is not validated teaching advice.</p>
+  </footer>
+  <script src="/static/app.js?v=20261201"></script>
+</body>
+</html>

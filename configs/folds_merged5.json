@@ -1,0 +1,2183 @@
+{
+ "scheme": "merged5",
+ "n_clips": 190,
+ "clips": [
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0029.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0030.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0031.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0032.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0037.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0038.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0039.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0089.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0090.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_0091.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9914.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9915.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9916.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9917.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9954.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9955.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9956.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9957.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9982.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9983.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/48. Hello/MVI_9984.mp4",
+   "sign_id": "48",
+   "sign_name": "Hello",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0033.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0034.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0035.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0036.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0040.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0041.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0042.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0092.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0093.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_0094.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9918.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9919.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9920.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9921.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9959.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9960.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9961.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9962.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9985.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9986.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/49. How are you/MVI_9987.mp4",
+   "sign_id": "49",
+   "sign_name": "How are you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0037.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0038.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0039.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0040.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0043.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0044.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0045.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0095.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0096.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_0097.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9923.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9924.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9925.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9926.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9963.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9964.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9965.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9966.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9988.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9989.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/50. Alright/MVI_9990.mp4",
+   "sign_id": "50",
+   "sign_name": "Alright",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4",
+   "sign_id": "51",
+   "sign_name": "Good Morning",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4",
+   "sign_id": "52",
+   "sign_name": "Good afternoon",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0001.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0052.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0053.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0054.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0055.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0105.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0106.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_0107.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9940.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9941.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9942.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9943.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9976.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9977.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9978.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9979.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9998.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/53. Good evening/MVI_9999.mp4",
+   "sign_id": "53",
+   "sign_name": "Good evening",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0002.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0003.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0004.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0055.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0056.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0057.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0057_.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0058.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0059.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_005_6.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0108.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0109.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_0110.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9944.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9945.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9946.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9947.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9980.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9981.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9982.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/54. Good night/MVI_9983.mp4",
+   "sign_id": "54",
+   "sign_name": "Good night",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0006.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0007.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0008.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0058.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0059.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0060.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0061.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0062.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0063.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0111.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0112.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_0113.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9948.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9949.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9950.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9951.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9984.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9985.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/55. Thank you/MVI_9987.mp4",
+   "sign_id": "55",
+   "sign_name": "Thank you",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0009.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0010.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0011.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S4"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0061.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0062.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0063.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S5"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0065.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0066.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0067.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0068.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S2"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0114.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0115.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_0116.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S6"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9952.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9953.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9954.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9955.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S3"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9988.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9989.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9990.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S1"
+  },
+  {
+   "file_path": "preprocessed/Greetings/56. Pleased/MVI_9991.mp4",
+   "sign_id": "56",
+   "sign_name": "Pleased",
+   "session": "S1"
+  }
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "test_sessions": [
+    "S1",
+    "S2"
+   ],
+   "val_sessions": [
+    "S3"
+   ],
+   "train_sessions": [
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "role": {
+    "preprocessed/Greetings/48. Hello/MVI_0029.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0030.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0031.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0032.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0089.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0090.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0091.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9914.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9915.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9916.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9917.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9954.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9955.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9956.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9957.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0033.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0034.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0035.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0036.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0041.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0092.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0093.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0094.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9918.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9919.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9920.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9921.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9959.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9960.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9961.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9962.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0037.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0038.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0039.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0040.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0095.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0096.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0097.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9923.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9924.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9925.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9926.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9963.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9964.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9965.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9966.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0001.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0052.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0053.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0054.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0055.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0105.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0106.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0107.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9940.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9941.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9942.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9943.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9976.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9977.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9978.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9979.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9998.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9999.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0002.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0003.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0004.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0056.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057_.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0058.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0059.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_005_6.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0108.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0109.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0110.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9944.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9945.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9946.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9947.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9980.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9981.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9982.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9983.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0006.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0007.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0008.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0061.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0062.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0063.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0111.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0112.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0113.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9948.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9949.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9950.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9951.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9984.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9985.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9986.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9987.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0009.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0010.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0011.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0065.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0066.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0067.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0068.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0114.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0115.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0116.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9952.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9953.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9954.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9955.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9988.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9989.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9990.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9991.mp4": "test"
+   }
+  },
+  {
+   "fold": 1,
+   "test_sessions": [
+    "S3"
+   ],
+   "val_sessions": [
+    "S4"
+   ],
+   "train_sessions": [
+    "S1",
+    "S2",
+    "S5",
+    "S6"
+   ],
+   "role": {
+    "preprocessed/Greetings/48. Hello/MVI_0029.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0030.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0031.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0032.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0089.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0090.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0091.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9914.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9915.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9916.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9917.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9956.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9957.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9982.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9983.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9984.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0033.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0034.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0035.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0036.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0041.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0092.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0093.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0094.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9918.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9919.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9920.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9921.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9959.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9960.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9961.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9962.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9985.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9986.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9987.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0095.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0096.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0097.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9923.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9924.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9925.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9926.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9963.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9964.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9965.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9966.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9988.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9989.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9990.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0001.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0052.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0053.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0054.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0105.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0106.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0107.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9940.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9941.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9942.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9943.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9976.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9977.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9978.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9979.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9998.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9999.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0002.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0003.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0004.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0056.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057_.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_005_6.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0108.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0109.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0110.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9944.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9945.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9946.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9947.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9980.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9981.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0006.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0007.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0008.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0111.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0112.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0113.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9948.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9949.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9950.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9951.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0009.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0010.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0011.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0065.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0066.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0067.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0068.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0114.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0115.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0116.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9952.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9953.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9954.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9955.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9991.mp4": "train"
+   }
+  },
+  {
+   "fold": 2,
+   "test_sessions": [
+    "S4"
+   ],
+   "val_sessions": [
+    "S5"
+   ],
+   "train_sessions": [
+    "S1",
+    "S2",
+    "S3",
+    "S6"
+   ],
+   "role": {
+    "preprocessed/Greetings/48. Hello/MVI_0029.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0030.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0031.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0032.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0037.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0038.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0039.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0089.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0090.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0091.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9914.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9915.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9916.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9917.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9956.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9957.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9982.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9983.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9984.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0033.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0034.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0035.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0036.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0040.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0041.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0042.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0092.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0093.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0094.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9918.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9919.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9920.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9921.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9959.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9960.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9961.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9962.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9985.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9986.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9987.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0043.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0044.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0045.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0095.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0096.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0097.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9923.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9924.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9925.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9926.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9963.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9964.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9965.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9966.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9988.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9989.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9990.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0001.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0052.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0053.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0054.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0105.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0106.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0107.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9940.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9941.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9942.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9943.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9976.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9977.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9978.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9979.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9998.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9999.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0002.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0003.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0004.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0055.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0056.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0057.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0057_.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_005_6.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0108.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0109.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0110.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9944.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9945.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9946.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9947.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9980.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9981.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0006.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0007.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0008.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0058.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0059.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0060.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0111.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0112.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0113.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9948.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9949.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9950.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9951.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0009.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0010.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0011.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0061.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0062.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0063.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0065.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0066.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0067.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0068.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0114.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0115.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0116.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9952.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9953.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9991.mp4": "train"
+   }
+  },
+  {
+   "fold": 3,
+   "test_sessions": [
+    "S5"
+   ],
+   "val_sessions": [
+    "S6"
+   ],
+   "train_sessions": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "role": {
+    "preprocessed/Greetings/48. Hello/MVI_0029.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0030.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0031.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0032.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0037.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0038.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0039.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0089.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0090.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0091.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9914.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9915.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9916.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9917.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9956.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9957.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0033.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0034.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0035.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0036.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0040.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0041.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0042.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0092.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0093.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0094.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9918.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9919.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9920.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9921.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9959.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9960.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9961.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9962.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0043.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0044.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0045.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0095.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0096.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0097.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9923.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9924.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9925.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9926.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9963.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9964.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9965.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9966.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0001.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0052.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0053.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0054.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0105.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0106.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0107.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9940.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9941.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9942.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9943.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9976.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9977.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9978.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9979.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9998.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9999.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0002.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0003.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0004.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0055.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0056.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0057.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0057_.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_005_6.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0108.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0109.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0110.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9944.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9945.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9946.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9947.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9980.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9981.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0006.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0007.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0008.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0058.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0059.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0060.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0111.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0112.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0113.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9948.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9949.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9950.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9951.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0009.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0010.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0011.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0061.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0062.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0063.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0065.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0066.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0067.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0068.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0114.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0115.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0116.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9952.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9953.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9991.mp4": "train"
+   }
+  },
+  {
+   "fold": 4,
+   "test_sessions": [
+    "S6"
+   ],
+   "val_sessions": [
+    "S1",
+    "S2"
+   ],
+   "train_sessions": [
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "role": {
+    "preprocessed/Greetings/48. Hello/MVI_0029.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0030.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0031.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0032.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_0037.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0038.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0039.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_0089.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0090.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_0091.mp4": "test",
+    "preprocessed/Greetings/48. Hello/MVI_9914.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9915.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9916.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9917.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9954.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9955.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9956.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9957.mp4": "val",
+    "preprocessed/Greetings/48. Hello/MVI_9982.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9983.mp4": "train",
+    "preprocessed/Greetings/48. Hello/MVI_9984.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0033.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0034.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0035.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0036.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_0040.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0041.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0042.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_0092.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0093.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_0094.mp4": "test",
+    "preprocessed/Greetings/49. How are you/MVI_9918.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9919.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9920.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9921.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9959.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9960.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9961.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9962.mp4": "val",
+    "preprocessed/Greetings/49. How are you/MVI_9985.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9986.mp4": "train",
+    "preprocessed/Greetings/49. How are you/MVI_9987.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0037.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0038.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0039.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0040.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_0043.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0044.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0045.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_0095.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0096.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_0097.mp4": "test",
+    "preprocessed/Greetings/50. Alright/MVI_9923.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9924.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9925.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9926.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9963.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9964.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9965.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9966.mp4": "val",
+    "preprocessed/Greetings/50. Alright/MVI_9988.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9989.mp4": "train",
+    "preprocessed/Greetings/50. Alright/MVI_9990.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0042.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0043.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0044.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0045.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_0046.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0047.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0048.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_0098.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0099.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_0100.mp4": "test",
+    "preprocessed/Greetings/51. Good Morning/MVI_9932.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9933.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9934.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9935.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9968.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9969.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9970.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9971.mp4": "val",
+    "preprocessed/Greetings/51. Good Morning/MVI_9991.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9992.mp4": "train",
+    "preprocessed/Greetings/51. Good Morning/MVI_9993.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0046.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0047.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0048.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0049.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (1).mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0050_ (2).mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0051.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0101.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0102.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_0103.mp4": "test",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9936.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9937.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9938.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9939.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9972.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9973.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9974.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9975.mp4": "val",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9994.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9995.mp4": "train",
+    "preprocessed/Greetings/52. Good afternoon/MVI_9996.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0001.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0052.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0053.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0054.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_0055.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (1).mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (2).mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_005_4 (3).mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_0105.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0106.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_0107.mp4": "test",
+    "preprocessed/Greetings/53. Good evening/MVI_9940.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9941.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9942.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9943.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9976.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9977.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9978.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9979.mp4": "val",
+    "preprocessed/Greetings/53. Good evening/MVI_9998.mp4": "train",
+    "preprocessed/Greetings/53. Good evening/MVI_9999.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0002.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0003.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0004.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0055.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0056.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_0057_.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0058.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0059.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_005_6.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_0108.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0109.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_0110.mp4": "test",
+    "preprocessed/Greetings/54. Good night/MVI_9944.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9945.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9946.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9947.mp4": "train",
+    "preprocessed/Greetings/54. Good night/MVI_9980.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9981.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9982.mp4": "val",
+    "preprocessed/Greetings/54. Good night/MVI_9983.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0006.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0007.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0008.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0058.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0059.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_0060_.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0061.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0062.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0063.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_0111.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0112.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_0113.mp4": "test",
+    "preprocessed/Greetings/55. Thank you/MVI_9948.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9949.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9950.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9951.mp4": "train",
+    "preprocessed/Greetings/55. Thank you/MVI_9984.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9985.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9986.mp4": "val",
+    "preprocessed/Greetings/55. Thank you/MVI_9987.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0009.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0010.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0011.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0061.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0062.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0063.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_0065.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0066.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0067.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0068.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_0114.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0115.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_0116.mp4": "test",
+    "preprocessed/Greetings/56. Pleased/MVI_9952.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9953.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9954.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9955.mp4": "train",
+    "preprocessed/Greetings/56. Pleased/MVI_9988.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9989.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9990.mp4": "val",
+    "preprocessed/Greetings/56. Pleased/MVI_9991.mp4": "val"
+   }
+  }
+ ]
+}

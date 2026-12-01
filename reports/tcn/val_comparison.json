@@ -1,0 +1,330 @@
+{
+ "rule": "(committed before any tcn_v2 result existed, 2026-11-21):\n  For each of the 11 folds (loso6 0-5, merged5 0-4), each config is evaluated\n  as the average of its 3 seed models on the fold's validation session:\n    (a) \"real-correct AUROC\": per assessed target, AUROC of REAL correct\n        validation clips (negatives) vs clear validation errors (positives),\n        averaged over the 6 assessed targets -- how well an unseen signer's\n        correct signing ranks below errors (the false-alarm problem);\n    (b) \"validation AUROC\": the training selection score (assessed targets +\n        sign match).\n  tcn_v2 is adopted if its fold-mean (a) is HIGHER than tcn_v1's and its\n  fold-mean (b) is not lower by more than 0.005. Otherwise tcn_v1 is kept.\n  The chosen config is then evaluated ONCE on the test sessions (3-seed\n  average, Platt calibration fitted on validation).",
+ "means": {
+  "tcn_v1": {
+   "a": 0.9660432927778438,
+   "b": 0.9673118894275554
+  },
+  "tcn_v2": {
+   "a": 0.9684085577959555,
+   "b": 0.969142483570221
+  }
+ },
+ "folds_where_v2_a_higher": 6,
+ "n_folds": 11,
+ "chosen": "tcn_v2",
+ "per_fold": {
+  "tcn_v1": [
+   {
+    "scheme": "loso6",
+    "fold": 0,
+    "a_real_correct_auroc": 0.9312356600562826,
+    "b_val_auroc": 0.9367450561847581,
+    "a_per_target": {
+     "dominant.handshape": 0.9531059443723199,
+     "dominant.location": 0.8032627221816411,
+     "dominant.orientation": 0.9412697154632639,
+     "nondominant.handshape": 0.990233931410402,
+     "nondominant.location": 0.932574679943101,
+     "nondominant.orientation": 0.9669669669669669
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 1,
+    "a_real_correct_auroc": 0.9652827069782335,
+    "b_val_auroc": 0.9708128373166905,
+    "a_per_target": {
+     "dominant.handshape": 0.9724857685009488,
+     "dominant.location": 0.8553921568627451,
+     "dominant.orientation": 0.9805453431372549,
+     "nondominant.handshape": 0.9950105042016807,
+     "nondominant.location": 0.9908963585434174,
+     "nondominant.orientation": 0.9973661106233538
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 2,
+    "a_real_correct_auroc": 0.981351537996198,
+    "b_val_auroc": 0.9780923204635605,
+    "a_per_target": {
+     "dominant.handshape": 0.9960882230545152,
+     "dominant.location": 0.9478615520282186,
+     "dominant.orientation": 0.9651220727453911,
+     "nondominant.handshape": 0.9948914431673053,
+     "nondominant.location": 0.9856274184632393,
+     "nondominant.orientation": 0.9985185185185185
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 3,
+    "a_real_correct_auroc": 0.977288372663388,
+    "b_val_auroc": 0.9751853027840554,
+    "a_per_target": {
+     "dominant.handshape": 0.9854121079504011,
+     "dominant.location": 0.9790660225442834,
+     "dominant.orientation": 0.9676616915422885,
+     "nondominant.handshape": 0.9991285403050109,
+     "nondominant.location": 0.9498910675381264,
+     "nondominant.orientation": 0.9825708061002179
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 4,
+    "a_real_correct_auroc": 0.9611093927330095,
+    "b_val_auroc": 0.9638719884994992,
+    "a_per_target": {
+     "dominant.handshape": 0.9694189602446484,
+     "dominant.location": 0.9913793103448276,
+     "dominant.orientation": 0.9975247524752475,
+     "nondominant.handshape": 0.8083333333333333,
+     "nondominant.location": 1.0,
+     "nondominant.orientation": 1.0
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 5,
+    "a_real_correct_auroc": 0.9952452246342754,
+    "b_val_auroc": 0.9954572038145825,
+    "a_per_target": {
+     "dominant.handshape": 0.9927269540834209,
+     "dominant.location": 0.9997879558948262,
+     "dominant.orientation": 0.9922043010752688,
+     "nondominant.handshape": 1.0,
+     "nondominant.location": 0.9871794871794872,
+     "nondominant.orientation": 0.9995726495726496
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 0,
+    "a_real_correct_auroc": 0.9435422265387187,
+    "b_val_auroc": 0.9477966813660533,
+    "a_per_target": {
+     "dominant.handshape": 0.9501446480231437,
+     "dominant.location": 0.8050600885515496,
+     "dominant.orientation": 0.9720397249809014,
+     "nondominant.handshape": 0.9928324270884824,
+     "nondominant.location": 0.9934640522875817,
+     "nondominant.orientation": 0.9477124183006536
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 1,
+    "a_real_correct_auroc": 0.981351537996198,
+    "b_val_auroc": 0.9780923204635605,
+    "a_per_target": {
+     "dominant.handshape": 0.9960882230545152,
+     "dominant.location": 0.9478615520282186,
+     "dominant.orientation": 0.9651220727453911,
+     "nondominant.handshape": 0.9948914431673053,
+     "nondominant.location": 0.9856274184632393,
+     "nondominant.orientation": 0.9985185185185185
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 2,
+    "a_real_correct_auroc": 0.977288372663388,
+    "b_val_auroc": 0.9751853027840554,
+    "a_per_target": {
+     "dominant.handshape": 0.9854121079504011,
+     "dominant.location": 0.9790660225442834,
+     "dominant.orientation": 0.9676616915422885,
+     "nondominant.handshape": 0.9991285403050109,
+     "nondominant.location": 0.9498910675381264,
+     "nondominant.orientation": 0.9825708061002179
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 3,
+    "a_real_correct_auroc": 0.9611093927330095,
+    "b_val_auroc": 0.9638719884994992,
+    "a_per_target": {
+     "dominant.handshape": 0.9694189602446484,
+     "dominant.location": 0.9913793103448276,
+     "dominant.orientation": 0.9975247524752475,
+     "nondominant.handshape": 0.8083333333333333,
+     "nondominant.location": 1.0,
+     "nondominant.orientation": 1.0
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 4,
+    "a_real_correct_auroc": 0.9516717955635826,
+    "b_val_auroc": 0.9553197815267959,
+    "a_per_target": {
+     "dominant.handshape": 0.9511877276691807,
+     "dominant.location": 0.9009996297667531,
+     "dominant.orientation": 0.9662211320597834,
+     "nondominant.handshape": 0.9943933876654528,
+     "nondominant.location": 0.9254823208778599,
+     "nondominant.orientation": 0.9717465753424658
+    }
+   }
+  ],
+  "tcn_v2": [
+   {
+    "scheme": "loso6",
+    "fold": 0,
+    "a_real_correct_auroc": 0.9480286821099586,
+    "b_val_auroc": 0.9494255433826737,
+    "a_per_target": {
+     "dominant.handshape": 0.9715567095479759,
+     "dominant.location": 0.845081568054541,
+     "dominant.orientation": 0.9591820559562495,
+     "nondominant.handshape": 0.994776288893936,
+     "nondominant.location": 0.9431009957325747,
+     "nondominant.orientation": 0.9744744744744744
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 1,
+    "a_real_correct_auroc": 0.9690716581208404,
+    "b_val_auroc": 0.9737200508293679,
+    "a_per_target": {
+     "dominant.handshape": 0.9828722660541296,
+     "dominant.location": 0.8613834422657952,
+     "dominant.orientation": 0.9862898284313726,
+     "nondominant.handshape": 0.9960609243697479,
+     "nondominant.location": 0.9908963585434174,
+     "nondominant.orientation": 0.9969271290605795
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 2,
+    "a_real_correct_auroc": 0.9795200313194973,
+    "b_val_auroc": 0.9777216060427282,
+    "a_per_target": {
+     "dominant.handshape": 0.9932584269662922,
+     "dominant.location": 0.941468253968254,
+     "dominant.orientation": 0.9667829264241821,
+     "nondominant.handshape": 0.998297147722435,
+     "nondominant.location": 0.9817578772802653,
+     "nondominant.orientation": 0.9955555555555555
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 3,
+    "a_real_correct_auroc": 0.9731793357873517,
+    "b_val_auroc": 0.9722571487346702,
+    "a_per_target": {
+     "dominant.handshape": 0.987114028689521,
+     "dominant.location": 0.9694041867954911,
+     "dominant.orientation": 0.9731896075179657,
+     "nondominant.handshape": 0.9986928104575163,
+     "nondominant.location": 0.9288307915758897,
+     "nondominant.orientation": 0.9818445896877269
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 4,
+    "a_real_correct_auroc": 0.9680135053207947,
+    "b_val_auroc": 0.9676115372337556,
+    "a_per_target": {
+     "dominant.handshape": 0.9789755351681957,
+     "dominant.location": 0.9873563218390805,
+     "dominant.orientation": 0.9917491749174917,
+     "nondominant.handshape": 0.85,
+     "nondominant.location": 1.0,
+     "nondominant.orientation": 1.0
+    }
+   },
+   {
+    "scheme": "loso6",
+    "fold": 5,
+    "a_real_correct_auroc": 0.9926150293021432,
+    "b_val_auroc": 0.9935294400787779,
+    "a_per_target": {
+     "dominant.handshape": 0.987819838766211,
+     "dominant.location": 0.9967486570540006,
+     "dominant.orientation": 0.9949820788530466,
+     "nondominant.handshape": 1.0,
+     "nondominant.location": 0.9761396011396012,
+     "nondominant.orientation": 1.0
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 0,
+    "a_real_correct_auroc": 0.9468525318592748,
+    "b_val_auroc": 0.9495316261308194,
+    "a_per_target": {
+     "dominant.handshape": 0.9400192864030859,
+     "dominant.location": 0.8253636938646426,
+     "dominant.orientation": 0.9753246753246754,
+     "nondominant.handshape": 0.986159169550173,
+     "nondominant.location": 0.9967320261437909,
+     "nondominant.orientation": 0.9575163398692811
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 1,
+    "a_real_correct_auroc": 0.9795200313194973,
+    "b_val_auroc": 0.9777216060427282,
+    "a_per_target": {
+     "dominant.handshape": 0.9932584269662922,
+     "dominant.location": 0.941468253968254,
+     "dominant.orientation": 0.9667829264241821,
+     "nondominant.handshape": 0.998297147722435,
+     "nondominant.location": 0.9817578772802653,
+     "nondominant.orientation": 0.9955555555555555
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 2,
+    "a_real_correct_auroc": 0.9731793357873517,
+    "b_val_auroc": 0.9722571487346702,
+    "a_per_target": {
+     "dominant.handshape": 0.987114028689521,
+     "dominant.location": 0.9694041867954911,
+     "dominant.orientation": 0.9731896075179657,
+     "nondominant.handshape": 0.9986928104575163,
+     "nondominant.location": 0.9288307915758897,
+     "nondominant.orientation": 0.9818445896877269
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 3,
+    "a_real_correct_auroc": 0.9680135053207947,
+    "b_val_auroc": 0.9676115372337556,
+    "a_per_target": {
+     "dominant.handshape": 0.9789755351681957,
+     "dominant.location": 0.9873563218390805,
+     "dominant.orientation": 0.9917491749174917,
+     "nondominant.handshape": 0.85,
+     "nondominant.location": 1.0,
+     "nondominant.orientation": 1.0
+    }
+   },
+   {
+    "scheme": "merged5",
+    "fold": 4,
+    "a_real_correct_auroc": 0.9545004895080078,
+    "b_val_auroc": 0.9591800748284841,
+    "a_per_target": {
+     "dominant.handshape": 0.9704171155918117,
+     "dominant.location": 0.8908256201406887,
+     "dominant.orientation": 0.9630407217244892,
+     "nondominant.handshape": 0.9908097797815155,
+     "nondominant.location": 0.9268450118338951,
+     "nondominant.orientation": 0.9850646879756468
+    }
+   }
+  ]
+ }
+}

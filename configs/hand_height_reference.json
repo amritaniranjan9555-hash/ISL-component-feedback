@@ -1,0 +1,117 @@
+{
+ "margin": 0.1,
+ "measure": "5th percentile of middle-knuckle height, shoulder widths from the shoulder midpoint (negative = above)",
+ "validation": {
+  "method": "leave-one-session-out on correct dataset signing (each clip vs other sessions)",
+  "by_margin": {
+   "0.05": {
+    "false_flags": 37,
+    "n_hand_clips": 364,
+    "rate": 0.1016
+   },
+   "0.10": {
+    "false_flags": 9,
+    "n_hand_clips": 364,
+    "rate": 0.0247
+   },
+   "0.15": {
+    "false_flags": 1,
+    "n_hand_clips": 364,
+    "rate": 0.0027
+   }
+  },
+  "learner_tests": "one real learner test with raised hands (Thank you, 2026-11-29) is the only known positive; detection rate on real errors is not measured"
+ },
+ "signs": {
+  "Alright": {
+   "right": {
+    "highest": -0.241,
+    "n": 21
+   },
+   "left": {
+    "highest": -0.259,
+    "n": 20
+   }
+  },
+  "Good Morning": {
+   "right": {
+    "highest": -0.63,
+    "n": 21
+   },
+   "left": {
+    "highest": 1.721,
+    "n": 18
+   }
+  },
+  "Good afternoon": {
+   "right": {
+    "highest": -0.927,
+    "n": 22
+   },
+   "left": {
+    "highest": 1.717,
+    "n": 20
+   }
+  },
+  "Good evening": {
+   "right": {
+    "highest": -0.527,
+    "n": 21
+   },
+   "left": {
+    "highest": 1.735,
+    "n": 19
+   }
+  },
+  "Good night": {
+   "right": {
+    "highest": -0.693,
+    "n": 21
+   },
+   "left": {
+    "highest": 1.759,
+    "n": 18
+   }
+  },
+  "Hello": {
+   "right": {
+    "highest": -0.725,
+    "n": 21
+   },
+   "left": {
+    "highest": 1.74,
+    "n": 21
+   }
+  },
+  "How are you": {
+   "right": {
+    "highest": -0.429,
+    "n": 21
+   },
+   "left": {
+    "highest": -0.273,
+    "n": 21
+   }
+  },
+  "Pleased": {
+   "right": {
+    "highest": -0.33,
+    "n": 21
+   },
+   "left": {
+    "highest": 1.723,
+    "n": 18
+   }
+  },
+  "Thank you": {
+   "right": {
+    "highest": -0.24,
+    "n": 21
+   },
+   "left": {
+    "highest": -0.207,
+    "n": 19
+   }
+  }
+ }
+}

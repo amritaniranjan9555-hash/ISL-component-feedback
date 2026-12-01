@@ -1,0 +1,67 @@
+{
+ "bundle_manifest": "models/tcn_v4_bundle/manifest.json",
+ "limits": {
+  "extensions": [
+   ".mp4",
+   ".mov",
+   ".m4v",
+   ".webm",
+   ".avi",
+   ".mkv"
+  ],
+  "max_bytes": 104857600,
+  "min_duration_s": 1.0,
+  "max_duration_s": 15.0,
+  "min_frames": 15,
+  "min_short_side_px": 240,
+  "min_pose_coverage": 0.9
+ },
+ "policy": {
+  "components": {
+   "handshape": {
+    "display": "experimental",
+    "checks": "Whether the fingers look more bent or straighter, more spread apart, or the thumb tucked in, compared with how the model learned this sign."
+   },
+   "orientation": {
+    "display": "experimental",
+    "checks": "Whether the palm looks turned (forearm rotated) or the wrist bent, compared with how the model learned this sign."
+   },
+   "location": {
+    "display": "not_assessable",
+    "reason": "The model's hand-location analysis is not validated: in our evaluation it often flagged correct signing as different. Only the height of the hand is checked, with a separate measured rule (see 'Hand height')."
+   },
+   "movement": {
+    "display": "not_assessable",
+    "reason": "Movement analysis is not available yet: in our evaluation the movement model missed most movement errors."
+   }
+  },
+  "low_sign_match": "gate",
+  "show_error_type_hints": false,
+  "disclaimer": "Experimental analysis only. These results are not validated teaching corrections and can be wrong, including for correct signing.",
+  "limitations": [
+   "The model was evaluated on synthetic (computer-generated) errors only, not on real learner mistakes.",
+   "Test results are exploratory: the same test recordings were analysed several times during development.",
+   "The model was trained on studio recordings of a small number of signers; phone videos and new signers may give less reliable results.",
+   "Movement is not checked yet. Hand location is checked for height only, with a measured rule (not the model)."
+  ],
+  "hints": {
+   "enabled": true,
+   "references": "configs/bundles/tcn_v3_hint_references.json",
+   "max_per_component": 2
+  },
+  "speed": {
+   "action": "gate",
+   "range": [
+    0.67,
+    1.5
+   ],
+   "source": "docs/HYBRID_DTW_TCN.md section 6 (speed experiment, validation session S1)"
+  },
+  "min_probability_to_flag": 0.5,
+  "hand_height": {
+   "enabled": true,
+   "references": "configs/hand_height_reference.json",
+   "note": "Rule-based (not the model): flags a hand whose highest point is more than 0.10 shoulder widths above the highest reference recording of the sign; 2.5% false flags on correct dataset signing (leave-one-session-out)."
+  }
+ }
+}

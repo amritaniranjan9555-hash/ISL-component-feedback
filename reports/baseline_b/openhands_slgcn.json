@@ -1,0 +1,1058 @@
+{
+ "model": "OpenHands SL-GCN (decoupled-gcn + fc), include_slgcn.zip, unchanged",
+ "checkpoint_epoch": 113,
+ "checkpoint_recorded_best_val_acc_on_test_split": 0.9424019455909729,
+ "full_test_split": {
+  "n": 816,
+  "missing_pose": 1,
+  "top1": 0.8885,
+  "top5": 0.9804
+ },
+ "greetings_test_split": {
+  "n": 41,
+  "missing_pose": 0,
+  "top1_263": 0.9268,
+  "top5_263": 1.0,
+  "top1_9way": 1.0
+ },
+ "classes_9": [
+  "48.hello",
+  "49.howareyou",
+  "50.alright",
+  "51.goodmorning",
+  "52.goodafternoon",
+  "53.goodevening",
+  "54.goodnight",
+  "55.thankyou",
+  "56.pleased"
+ ],
+ "items": [
+  {
+   "file": "Greetings/48. Hello/MVI_0029.MOV",
+   "word": "48.hello",
+   "pose_found": true,
+   "pred_263": "48.hello",
+   "top5_263": [
+    "48.hello",
+    "18.curved",
+    "85.night",
+    "94.artist",
+    "84.evening"
+   ],
+   "pred_9": "48.hello",
+   "probs_9": {
+    "48.hello": 1.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/48. Hello/MVI_9914.MOV",
+   "word": "48.hello",
+   "pose_found": true,
+   "pred_263": "48.hello",
+   "top5_263": [
+    "48.hello",
+    "37.hat",
+    "78.year",
+    "98.sick",
+    "48.green"
+   ],
+   "pred_9": "48.hello",
+   "probs_9": {
+    "48.hello": 1.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/48. Hello/MVI_9956.MOV",
+   "word": "48.hello",
+   "pose_found": true,
+   "pred_263": "48.hello",
+   "top5_263": [
+    "48.hello",
+    "89.warm",
+    "6.ugly",
+    "18.curved",
+    "30.dirty"
+   ],
+   "pred_9": "48.hello",
+   "probs_9": {
+    "48.hello": 1.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/48. Hello/MVI_9983.MOV",
+   "word": "48.hello",
+   "pose_found": true,
+   "pred_263": "48.hello",
+   "top5_263": [
+    "48.hello",
+    "56.grey",
+    "51.goodmorning",
+    "48.green",
+    "54.goodnight"
+   ],
+   "pred_9": "48.hello",
+   "probs_9": {
+    "48.hello": 1.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/49. How are you/MVI_0033.MOV",
+   "word": "49.howareyou",
+   "pose_found": true,
+   "pred_263": "49.howareyou",
+   "top5_263": [
+    "49.howareyou",
+    "99.healthy",
+    "1.dog",
+    "28.shallow",
+    "12.peace"
+   ],
+   "pred_9": "49.howareyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 1.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/49. How are you/MVI_9959.MOV",
+   "word": "49.howareyou",
+   "pose_found": true,
+   "pred_263": "49.howareyou",
+   "top5_263": [
+    "49.howareyou",
+    "99.healthy",
+    "97.dry",
+    "42.t-shirt",
+    "2.death"
+   ],
+   "pred_9": "49.howareyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 1.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/49. How are you/MVI_0041.MOV",
+   "word": "49.howareyou",
+   "pose_found": true,
+   "pred_263": "49.howareyou",
+   "top5_263": [
+    "49.howareyou",
+    "99.healthy",
+    "1.dog",
+    "28.shallow",
+    "2.death"
+   ],
+   "pred_9": "49.howareyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 1.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/49. How are you/MVI_9920.MOV",
+   "word": "49.howareyou",
+   "pose_found": true,
+   "pred_263": "49.howareyou",
+   "top5_263": [
+    "49.howareyou",
+    "1.dog",
+    "99.healthy",
+    "42.t-shirt",
+    "62.spring"
+   ],
+   "pred_9": "49.howareyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 1.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/50. Alright/MVI_9989.MOV",
+   "word": "50.alright",
+   "pose_found": true,
+   "pred_263": "50.alright",
+   "top5_263": [
+    "50.alright",
+    "42.t-shirt",
+    "30.bedroom",
+    "8.race(ethnicity)",
+    "31.kitchen"
+   ],
+   "pred_9": "50.alright",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 1.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/50. Alright/MVI_9924.MOV",
+   "word": "50.alright",
+   "pose_found": true,
+   "pred_263": "42.t-shirt",
+   "top5_263": [
+    "42.t-shirt",
+    "50.alright",
+    "30.bedroom",
+    "32.bathroom",
+    "41.letter"
+   ],
+   "pred_9": "50.alright",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 1.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/50. Alright/MVI_0044.MOV",
+   "word": "50.alright",
+   "pose_found": true,
+   "pred_263": "42.t-shirt",
+   "top5_263": [
+    "42.t-shirt",
+    "50.alright",
+    "30.bedroom",
+    "31.kitchen",
+    "8.animal"
+   ],
+   "pred_9": "50.alright",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 1.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/50. Alright/MVI_0045.MOV",
+   "word": "50.alright",
+   "pose_found": true,
+   "pred_263": "42.t-shirt",
+   "top5_263": [
+    "42.t-shirt",
+    "50.alright",
+    "30.bedroom",
+    "31.kitchen",
+    "8.animal"
+   ],
+   "pred_9": "50.alright",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 1.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/51. Good Morning/MVI_9934.MOV",
+   "word": "51.goodmorning",
+   "pose_found": true,
+   "pred_263": "51.goodmorning",
+   "top5_263": [
+    "51.goodmorning",
+    "52.goodafternoon",
+    "1.dog",
+    "86.fast",
+    "54.goodnight"
+   ],
+   "pred_9": "51.goodmorning",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 1.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/51. Good Morning/MVI_0043.MOV",
+   "word": "51.goodmorning",
+   "pose_found": true,
+   "pred_263": "51.goodmorning",
+   "top5_263": [
+    "51.goodmorning",
+    "94.good",
+    "52.goodafternoon",
+    "54.goodnight",
+    "49.blue"
+   ],
+   "pred_9": "51.goodmorning",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.9993000030517578,
+    "52.goodafternoon": 0.00039999998989515007,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.00019999999494757503,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/51. Good Morning/MVI_9992.MOV",
+   "word": "51.goodmorning",
+   "pose_found": true,
+   "pred_263": "51.goodmorning",
+   "top5_263": [
+    "51.goodmorning",
+    "52.goodafternoon",
+    "56.pleased",
+    "54.goodnight",
+    "1.dog"
+   ],
+   "pred_9": "51.goodmorning",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 1.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/51. Good Morning/MVI_0099.MOV",
+   "word": "51.goodmorning",
+   "pose_found": true,
+   "pred_263": "51.goodmorning",
+   "top5_263": [
+    "51.goodmorning",
+    "54.goodnight",
+    "52.goodafternoon",
+    "5.beautiful",
+    "25.office"
+   ],
+   "pred_9": "51.goodmorning",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.6470000147819519,
+    "52.goodafternoon": 9.999999747378752e-05,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.3528999984264374,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_0050_ (1).MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "51.goodmorning",
+    "54.goodnight",
+    "48.hello",
+    "1.dog"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 9.999999747378752e-05,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.15719999372959137,
+    "52.goodafternoon": 0.8416000008583069,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0010999999940395355,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_9938.MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "89.waiter",
+    "89.warm",
+    "51.goodmorning",
+    "25.office"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 1.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_0050_ (2).MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "51.goodmorning",
+    "54.goodnight",
+    "89.waiter",
+    "99.healthy"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0008999999845400453,
+    "52.goodafternoon": 0.9987999796867371,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0003000000142492354,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_9972.MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "51.goodmorning",
+    "54.goodnight",
+    "89.warm",
+    "99.healthy"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 1.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_9994.MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "89.warm",
+    "56.grey",
+    "51.goodmorning",
+    "26.bed"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 1.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/52. Good afternoon/MVI_0051.MOV",
+   "word": "52.goodafternoon",
+   "pose_found": true,
+   "pred_263": "52.goodafternoon",
+   "top5_263": [
+    "52.goodafternoon",
+    "89.waiter",
+    "99.healthy",
+    "51.goodmorning",
+    "89.warm"
+   ],
+   "pred_9": "52.goodafternoon",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 1.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_0052.MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "38.page",
+    "54.goodnight",
+    "30.dirty",
+    "88.patient"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 1.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_005_4 (2).MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "30.hospital",
+    "49.howareyou",
+    "30.dirty",
+    "88.patient"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.00019999999494757503,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.9998000264167786,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_005_4 (3).MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "30.dirty",
+    "88.patient",
+    "30.hospital",
+    "54.goodnight"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 1.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_0105.MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "30.dirty",
+    "81.second",
+    "25.office",
+    "54.goodnight"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 1.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_005_4 (1).MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "49.howareyou",
+    "30.hospital",
+    "38.page",
+    "54.goodnight"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.00019999999494757503,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.9998000264167786,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_9976.MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "30.dirty",
+    "29.clean",
+    "38.page",
+    "54.goodnight"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 1.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/53. Good evening/MVI_9941.MOV",
+   "word": "53.goodevening",
+   "pose_found": true,
+   "pred_263": "53.goodevening",
+   "top5_263": [
+    "53.goodevening",
+    "30.dirty",
+    "38.page",
+    "54.goodnight",
+    "5.beautiful"
+   ],
+   "pred_9": "53.goodevening",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 1.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/54. Good night/MVI_9946.MOV",
+   "word": "54.goodnight",
+   "pose_found": true,
+   "pred_263": "54.goodnight",
+   "top5_263": [
+    "54.goodnight",
+    "87.hot",
+    "89.waiter",
+    "51.goodmorning",
+    "91.new"
+   ],
+   "pred_9": "54.goodnight",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 1.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/54. Good night/MVI_0108.MOV",
+   "word": "54.goodnight",
+   "pose_found": true,
+   "pred_263": "54.goodnight",
+   "top5_263": [
+    "54.goodnight",
+    "22.restaurant",
+    "89.waiter",
+    "81.second",
+    "6.ugly"
+   ],
+   "pred_9": "54.goodnight",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 1.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/54. Good night/MVI_9981.MOV",
+   "word": "54.goodnight",
+   "pose_found": true,
+   "pred_263": "54.goodnight",
+   "top5_263": [
+    "54.goodnight",
+    "51.goodmorning",
+    "38.page",
+    "52.goodafternoon",
+    "53.goodevening"
+   ],
+   "pred_9": "54.goodnight",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 1.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/54. Good night/MVI_9947.MOV",
+   "word": "54.goodnight",
+   "pose_found": true,
+   "pred_263": "54.goodnight",
+   "top5_263": [
+    "54.goodnight",
+    "89.waiter",
+    "91.new",
+    "51.goodmorning",
+    "87.hot"
+   ],
+   "pred_9": "54.goodnight",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 1.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/55. Thank you/MVI_9948.MOV",
+   "word": "55.thankyou",
+   "pose_found": true,
+   "pred_263": "55.thankyou",
+   "top5_263": [
+    "55.thankyou",
+    "85.student",
+    "2.cat",
+    "38.page",
+    "62.spring"
+   ],
+   "pred_9": "55.thankyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 1.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/55. Thank you/MVI_0111.MOV",
+   "word": "55.thankyou",
+   "pose_found": true,
+   "pred_263": "55.thankyou",
+   "top5_263": [
+    "55.thankyou",
+    "76.neighbour",
+    "95.author",
+    "93.soldier",
+    "55.computer"
+   ],
+   "pred_9": "55.thankyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 1.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/55. Thank you/MVI_0060.MOV",
+   "word": "55.thankyou",
+   "pose_found": true,
+   "pred_263": "55.thankyou",
+   "top5_263": [
+    "55.thankyou",
+    "38.page",
+    "19.house",
+    "76.neighbour",
+    "37.book"
+   ],
+   "pred_9": "55.thankyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 1.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/55. Thank you/MVI_0059.MOV",
+   "word": "55.thankyou",
+   "pose_found": true,
+   "pred_263": "55.thankyou",
+   "top5_263": [
+    "55.thankyou",
+    "38.page",
+    "37.book",
+    "76.neighbour",
+    "85.student"
+   ],
+   "pred_9": "55.thankyou",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 1.0,
+    "56.pleased": 0.0
+   }
+  },
+  {
+   "file": "Greetings/56. Pleased/MVI_0009.MOV",
+   "word": "56.pleased",
+   "pose_found": true,
+   "pred_263": "56.pleased",
+   "top5_263": [
+    "56.pleased",
+    "10.plane",
+    "15.boat",
+    "70.grandmother",
+    "6.mouse"
+   ],
+   "pred_9": "56.pleased",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 1.0
+   }
+  },
+  {
+   "file": "Greetings/56. Pleased/MVI_9954.MOV",
+   "word": "56.pleased",
+   "pose_found": true,
+   "pred_263": "56.pleased",
+   "top5_263": [
+    "56.pleased",
+    "40.i",
+    "46.clothing",
+    "1.dog",
+    "10.plane"
+   ],
+   "pred_9": "56.pleased",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 1.0
+   }
+  },
+  {
+   "file": "Greetings/56. Pleased/MVI_0061.MOV",
+   "word": "56.pleased",
+   "pose_found": true,
+   "pred_263": "56.pleased",
+   "top5_263": [
+    "56.pleased",
+    "10.plane",
+    "15.boat",
+    "9.train",
+    "40.i"
+   ],
+   "pred_9": "56.pleased",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 1.0
+   }
+  },
+  {
+   "file": "Greetings/56. Pleased/MVI_9991.MOV",
+   "word": "56.pleased",
+   "pose_found": true,
+   "pred_263": "56.pleased",
+   "top5_263": [
+    "56.pleased",
+    "40.i",
+    "70.grandmother",
+    "6.mouse",
+    "1.dog"
+   ],
+   "pred_9": "56.pleased",
+   "probs_9": {
+    "48.hello": 0.0,
+    "49.howareyou": 0.0,
+    "50.alright": 0.0,
+    "51.goodmorning": 0.0,
+    "52.goodafternoon": 0.0,
+    "53.goodevening": 0.0,
+    "54.goodnight": 0.0,
+    "55.thankyou": 0.0,
+    "56.pleased": 1.0
+   }
+  }
+ ],
+ "coordinates": "pose pixels divided by (vid_shape[0], vid_shape[1]) for x, y (see to_model_coords)",
+ "caveat": "Checkpoint was selected on val_acc computed on the official test split (config valid_pipeline)."
+}

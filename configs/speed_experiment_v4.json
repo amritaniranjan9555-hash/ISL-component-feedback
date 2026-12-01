@@ -1,0 +1,85 @@
+{
+ "experiment": "exp0_tcn_v4_dtw_retimed",
+ "scheme": "loso6",
+ "fold": 5,
+ "evaluate_role": "val",
+ "allowed_roles": [
+  "train",
+  "val"
+ ],
+ "bundle_manifest": "models/tcn_v4_bundle/manifest.json",
+ "hint_references": "configs/bundles/tcn_v3_hint_references.json",
+ "variants": {
+  "uniform_factors": [
+   0.5,
+   0.67,
+   0.8,
+   1.0,
+   1.25,
+   1.5,
+   2.0
+  ],
+  "hold_variants": {
+   "longer_holds": [
+    2.0,
+    0.7
+   ],
+   "shorter_holds": [
+    0.5,
+    1.3
+   ]
+  },
+  "slow_start": [
+   1.5,
+   0.75
+  ],
+  "smooth_seeds": [
+   11,
+   22,
+   33
+  ],
+  "smooth_amplitude": 0.3,
+  "pause_s": 0.5,
+  "rest_extension_s": 1.0
+ },
+ "duplication_controls": [
+  0.5,
+  1.5,
+  2.0
+ ],
+ "realistic_set": [
+  "x0.67",
+  "x0.80",
+  "x1.25",
+  "x1.50",
+  "longer_holds",
+  "shorter_holds",
+  "slow_start",
+  "smooth_11",
+  "smooth_22",
+  "smooth_33",
+  "pause_mid",
+  "rest_ends"
+ ],
+ "slow_set": [
+  "x1.25",
+  "x1.50",
+  "x2.00"
+ ],
+ "rest_trim_margin_frames": 5,
+ "synthetic_errors": {
+  "components": [
+   "handshape",
+   "orientation"
+  ],
+  "label_status": "clear"
+ },
+ "hint_judge": {
+  "scalar_eps_iqr": 0.25
+ },
+ "bootstrap": {
+  "n": 2000,
+  "seed": 0
+ },
+ "notes": "Thresholds are the bundle's (fitted on S1 at natural speed); never refit here. A1 is a diagnostic oracle (uses the known time map) and is not a deployable method. tcn_v4: the clip is re-timed by DTW onto each presented sign's template before the model."
+}

@@ -1,0 +1,50 @@
+merged5 nondominant.handshape seed 0 flagged 614 true 407 precision 0.663
+merged5 nondominant.handshape seed 1 flagged 441 true 311 precision 0.705
+merged5 nondominant.handshape seed 2 flagged 1883 true 404 precision 0.215
+merged5 nondominant.orientation seed 0 flagged 179 true 178 precision 0.994
+merged5 nondominant.orientation seed 1 flagged 1338 true 151 precision 0.113
+merged5 nondominant.orientation seed 2 flagged 1021 true 119 precision 0.117
+
+G1 false alarms on REAL correct clips by test session (loso6, 3 seeds pooled; flagged/n):
+  dominant.handshape       S1:4/108  S2:22/111  S3:23/102  S4:1/81  S5:0/81  S6:2/36
+  dominant.location        S1:0/108  S2:7/111  S3:23/102  S4:16/81  S5:5/81  S6:3/36
+  dominant.orientation     S1:0/108  S2:40/111  S3:0/102  S4:22/81  S5:7/81  S6:5/36
+  nondominant.handshape    S1:2/108  S2:3/111  S3:2/102  S4:12/81  S5:0/0  S6:9/36
+  nondominant.location     S1:4/108  S2:8/111  S3:8/102  S4:0/81  S5:0/0  S6:7/36
+  nondominant.orientation  S1:3/108  S2:0/111  S3:8/102  S4:1/81  S5:0/0  S6:17/36
+by sign (all 6 targets summed): {'Hello': '14/315', 'How are you': '32/297', 'Alright': '35/315', 'Good Morning': '27/315', 'Good afternoon': '31/369', 'Good evening': '22/351', 'Good night': '45/297', 'Thank you': '28/315', 'Pleased': '30/297'}
+
+composition of precision false positives (loso6):
+  dominant.handshape       total 2481: {'single: movement error (not assessed)': '680 (27%)', 'single: same hand, location': '624 (25%)', 'single: same hand, orientation': '468 (19%)', 'single: error on OTHER hand': '456 (18%)', 'correct: time-warped': '103 (4%)', 'multi': '98 (4%)', 'correct: real': '52 (2%)'}
+  dominant.location        total 2847: {'single: movement error (not assessed)': '934 (33%)', 'single: same hand, handshape': '810 (28%)', 'single: same hand, orientation': '486 (17%)', 'single: error on OTHER hand': '271 (10%)', 'multi': '173 (6%)', 'correct: time-warped': '119 (4%)', 'correct: real': '54 (2%)'}
+  nondominant.location     total 1885: {'single: error on OTHER hand': '972 (52%)', 'single: movement error (not assessed)': '350 (19%)', 'single: same hand, handshape': '200 (11%)', 'multi': '162 (9%)', 'single: same hand, orientation': '120 (6%)', 'correct: time-warped': '54 (3%)', 'correct: real': '27 (1%)'}
+  nondominant.orientation  total 1948: {'single: error on OTHER hand': '1044 (54%)', 'single: movement error (not assessed)': '371 (19%)', 'multi': '174 (9%)', 'single: same hand, handshape': '150 (8%)', 'single: same hand, location': '120 (6%)', 'correct: time-warped': '60 (3%)', 'correct: real': '29 (1%)'}
+  nondominant.handshape    total 1710: {'single: error on OTHER hand': '1008 (59%)', 'single: movement error (not assessed)': '367 (21%)', 'multi': '168 (10%)', 'correct: time-warped': '55 (3%)', 'single: same hand, location': '48 (3%)', 'single: same hand, orientation': '36 (2%)', 'correct: real': '28 (2%)'}
+  dominant.orientation     total 3839: {'single: same hand, handshape': '1110 (29%)', 'single: movement error (not assessed)': '958 (25%)', 'single: same hand, location': '888 (23%)', 'single: error on OTHER hand': '456 (12%)', 'multi': '202 (5%)', 'correct: time-warped': '151 (4%)', 'correct: real': '74 (2%)'}
+
+('dominant.handshape', 'error_type_accuracy') mean 0.960 [min 0.919, max 0.987] runs=18
+('dominant.handshape', 'localisation_peak_in_changed_frames') mean 0.991 [min 0.959, max 1.000] runs=18
+('dominant.handshape', 'severity_spearman') mean 0.709 [min 0.649, max 0.771] runs=18
+('dominant.location', 'error_type_accuracy') mean 0.913 [min 0.800, max 0.992] runs=18
+('dominant.location', 'localisation_peak_in_changed_frames') mean 1.000 [min 1.000, max 1.000] runs=18
+('dominant.location', 'severity_spearman') mean 0.582 [min 0.487, max 0.677] runs=18
+('dominant.orientation', 'error_type_accuracy') mean 0.937 [min 0.817, max 1.000] runs=18
+('dominant.orientation', 'localisation_peak_in_changed_frames') mean 0.994 [min 0.941, max 1.000] runs=18
+('dominant.orientation', 'severity_spearman') mean 0.501 [min 0.368, max 0.598] runs=18
+('nondominant.handshape', 'error_type_accuracy') mean 0.931 [min 0.600, max 1.000] runs=15
+('nondominant.handshape', 'localisation_peak_in_changed_frames') mean 0.999 [min 0.991, max 1.000] runs=15
+('nondominant.handshape', 'severity_spearman') mean 0.509 [min -0.006, max 0.685] runs=15
+('nondominant.location', 'error_type_accuracy') mean 0.916 [min 0.833, max 0.979] runs=12
+('nondominant.location', 'localisation_peak_in_changed_frames') mean 1.000 [min 1.000, max 1.000] runs=14
+('nondominant.location', 'severity_spearman') mean 0.439 [min 0.287, max 0.763] runs=12
+('nondominant.orientation', 'error_type_accuracy') mean 0.872 [min 0.500, max 1.000] runs=15
+('nondominant.orientation', 'localisation_peak_in_changed_frames') mean 1.000 [min 1.000, max 1.000] runs=15
+('nondominant.orientation', 'severity_spearman') mean 0.301 [min -0.314, max 0.652] runs=15
+('sign', '9x9 confusion accuracy') mean 0.809 [min 0.500, max 1.000] runs=18
+{('dominant.handshape', 'fa+precision'): 18, ('dominant.location', 'fa+precision'): 17, ('dominant.orientation', 'fa+precision'): 18, ('nondominant.handshape', 'UNCALIBRATED'): 3, ('nondominant.location', 'UNCALIBRATED'): 3, ('nondominant.orientation', 'UNCALIBRATED'): 3, ('nondominant.handshape', 'fa+precision'): 15, ('nondominant.location', 'fa+precision'): 15, ('nondominant.orientation', 'fa+precision'): 15, ('dominant.location', 'fa_only'): 1}
+dominant.handshape       synthetic false positives whose source REAL clip is also flagged: 2399/2429 (99%)
+dominant.location        synthetic false positives whose source REAL clip is also flagged: 2339/2793 (84%)
+dominant.orientation     synthetic false positives whose source REAL clip is also flagged: 3738/3765 (99%)
+nondominant.handshape    synthetic false positives whose source REAL clip is also flagged: 1675/1682 (100%)
+nondominant.location     synthetic false positives whose source REAL clip is also flagged: 1838/1858 (99%)
+nondominant.orientation  synthetic false positives whose source REAL clip is also flagged: 1911/1919 (100%)

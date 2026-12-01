@@ -1,0 +1,1986 @@
+[
+ {
+  "job": "20261121-134446-8d244d91",
+  "sign": "Good afternoon",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Good afternoon'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.098
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.006
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-134446-8d244d91",
+  "sign": "Good afternoon",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.001,
+   "message": "The model is not confident that this video shows the sign 'Good afternoon'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.094
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.011
+   ]
+  },
+  "tempo": {
+   "ratio": 0.4857142857142857,
+   "status": "too_fast",
+   "attempt_frames": [
+    7,
+    23
+   ]
+  }
+ },
+ {
+  "job": "20261121-135640-9860295d",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.29
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-135640-9860295d",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.186
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    27
+   ]
+  }
+ },
+ {
+  "job": "20261121-135655-8a109dd3",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-135655-8a109dd3",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-144000-c7c35bf8",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-144000-c7c35bf8",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-144016-f189146c",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-144016-f189146c",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-144324-d781ca46",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-144324-d781ca46",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-144507-4f81ac5c",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-144507-4f81ac5c",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-151916-f3adb33b",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.99,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.993
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.287
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.001
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-151916-f3adb33b",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.901
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.036
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.001
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7222222222222222,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    22
+   ]
+  }
+ },
+ {
+  "job": "20261121-152143-360645ae",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.755,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.423
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-152143-360645ae",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.073,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.059
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    12,
+    30
+   ]
+  }
+ },
+ {
+  "job": "20261121-152311-2faba958",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.999,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.882
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.501
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-152311-2faba958",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.874
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.494
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-160450-ee3400a5",
+  "sign": "Good Morning",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Good Morning'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.937
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.999
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160450-ee3400a5",
+  "sign": "Good Morning",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Good Morning'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.938
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.885
+   ]
+  },
+  "tempo": {
+   "ratio": 0.6666666666666666,
+   "status": "too_fast",
+   "attempt_frames": [
+    7,
+    26
+   ]
+  }
+ },
+ {
+  "job": "20261121-160506-bee40c73",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.913
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.959
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160506-bee40c73",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.851
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.372
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7647058823529411,
+   "status": "ok",
+   "attempt_frames": [
+    5,
+    17
+   ]
+  }
+ },
+ {
+  "job": "20261121-160516-84c4f47d",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.913
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.959
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160516-84c4f47d",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.851
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.372
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7647058823529411,
+   "status": "ok",
+   "attempt_frames": [
+    5,
+    17
+   ]
+  }
+ },
+ {
+  "job": "20261121-160540-c23b5d6a",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.913
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.959
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160540-c23b5d6a",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.851
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.372
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7647058823529411,
+   "status": "ok",
+   "attempt_frames": [
+    5,
+    17
+   ]
+  }
+ },
+ {
+  "job": "20261121-160608-9f674067",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.577
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160608-9f674067",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.057
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.004
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7058823529411765,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    21
+   ]
+  }
+ },
+ {
+  "job": "20261121-160620-1102c793",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.577
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160620-1102c793",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.057
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.004
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7058823529411765,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    21
+   ]
+  }
+ },
+ {
+  "job": "20261121-160633-40034534",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.913
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.959
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160633-40034534",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Hello'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.851
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.372
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7647058823529411,
+   "status": "ok",
+   "attempt_frames": [
+    5,
+    17
+   ]
+  }
+ },
+ {
+  "job": "20261121-160823-822f4c60",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.007
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160823-822f4c60",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.004
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7777777777777778,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    19
+   ]
+  }
+ },
+ {
+  "job": "20261121-160933-9e06e5e4",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-160933-9e06e5e4",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-161028-054be96b",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.999,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.882
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.501
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161028-054be96b",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.874
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.494
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-161108-1e5853a6",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.755,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.423
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161108-1e5853a6",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.073,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.059
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    12,
+    30
+   ]
+  }
+ },
+ {
+  "job": "20261121-161133-cffba8bd",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.755,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.423
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161133-cffba8bd",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.073,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.059
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    12,
+    30
+   ]
+  }
+ },
+ {
+  "job": "20261121-161141-c385e9c2",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.99,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.993
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.287
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.001
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161141-c385e9c2",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.901
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.036
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.001
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7222222222222222,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    22
+   ]
+  }
+ },
+ {
+  "job": "20261121-161205-54e8ec7c",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.999,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.882
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.501
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161205-54e8ec7c",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.874
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.494
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261121-161218-2a4dd9d2",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.007
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-161218-2a4dd9d2",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.004
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7777777777777778,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    19
+   ]
+  }
+ },
+ {
+  "job": "20261121-171249-914bafae",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.29
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-171249-914bafae",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.0,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.186
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    27
+   ]
+  }
+ },
+ {
+  "job": "20261121-171303-1450d4b0",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.007
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261121-171303-1450d4b0",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.004
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7777777777777778,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    19
+   ]
+  }
+ },
+ {
+  "job": "20261122-021230-8f7badc6",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.999,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.882
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.501
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261122-021230-8f7badc6",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.874
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.494
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    24
+   ]
+  }
+ },
+ {
+  "job": "20261122-021311-37675bb4",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.007
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.002
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261122-021311-37675bb4",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.004
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.7777777777777778,
+   "status": "ok",
+   "attempt_frames": [
+    6,
+    19
+   ]
+  }
+ },
+ {
+  "job": "20261122-021347-02329ad3",
+  "sign": "Thank you",
+  "model": "v3",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.755,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "unclear",
+    0.423
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261122-021347-02329ad3",
+  "sign": "Thank you",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "uncertain_match",
+   "probability": 0.073,
+   "message": "The model is not confident that this video shows the sign 'Thank you'. You may have selected a different sign, or the signing may not be clearly visible. The component results compare your video with the selected sign, so they may be meaningless here and are hidden by default.",
+   "action": "gate",
+   "components_hidden": true
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.059
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    1.0
+   ],
+   "non.handshape": [
+    "no_difference_detected",
+    0.001
+   ],
+   "non.orientation": [
+    "possible_difference",
+    1.0
+   ]
+  },
+  "tempo": {
+   "ratio": 1.0555555555555556,
+   "status": "ok",
+   "attempt_frames": [
+    12,
+    30
+   ]
+  }
+ },
+ {
+  "job": "20261122-021657-9b744697",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.996,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.773
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.176
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261122-021657-9b744697",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.999,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "possible_difference",
+    0.618
+   ],
+   "dom.orientation": [
+    "possible_difference",
+    0.093
+   ]
+  },
+  "tempo": {
+   "ratio": 0.6470588235294118,
+   "status": "too_fast",
+   "attempt_frames": [
+    5,
+    15
+   ]
+  }
+ },
+ {
+  "job": "20261122-021921-dc00cc14",
+  "sign": "Hello",
+  "model": "v3",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 0.998,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.032
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.0
+   ]
+  },
+  "tempo": {
+   "ratio": null,
+   "status": "unknown",
+   "attempt_frames": null
+  }
+ },
+ {
+  "job": "20261122-021921-dc00cc14",
+  "sign": "Hello",
+  "model": "v4_dtw",
+  "sign_check": {
+   "status": "consistent",
+   "probability": 1.0,
+   "message": null,
+   "action": null,
+   "components_hidden": false
+  },
+  "components": {
+   "dom.handshape": [
+    "no_difference_detected",
+    0.023
+   ],
+   "dom.orientation": [
+    "no_difference_detected",
+    0.003
+   ]
+  },
+  "tempo": {
+   "ratio": 0.8823529411764706,
+   "status": "ok",
+   "attempt_frames": [
+    10,
+    24
+   ]
+  }
+ }
+]

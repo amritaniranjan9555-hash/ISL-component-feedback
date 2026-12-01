@@ -1,0 +1,479 @@
+{
+ "config": "tcn_v1",
+ "expected_runs": 33,
+ "found_runs": 33,
+ "problems": [],
+ "git_commits": [
+  "e6b24893e9b84d5c4cebf5ab204a71ed421358cc"
+ ],
+ "runs": [
+  {
+   "run": "loso6/fold0/seed0",
+   "epochs_run": 25,
+   "best_epoch": 14,
+   "best_val_auroc": 0.9232733224704395,
+   "test": [
+    "S1"
+   ],
+   "val": [
+    "S2"
+   ],
+   "n_train": 6544,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold0/seed1",
+   "epochs_run": 23,
+   "best_epoch": 12,
+   "best_val_auroc": 0.9166621042235691,
+   "test": [
+    "S1"
+   ],
+   "val": [
+    "S2"
+   ],
+   "n_train": 6544,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold0/seed2",
+   "epochs_run": 17,
+   "best_epoch": 6,
+   "best_val_auroc": 0.935137783648935,
+   "test": [
+    "S1"
+   ],
+   "val": [
+    "S2"
+   ],
+   "n_train": 6544,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold1/seed0",
+   "epochs_run": 34,
+   "best_epoch": 23,
+   "best_val_auroc": 0.9665794311445755,
+   "test": [
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 6660,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold1/seed1",
+   "epochs_run": 26,
+   "best_epoch": 15,
+   "best_val_auroc": 0.9599918979681966,
+   "test": [
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 6660,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold1/seed2",
+   "epochs_run": 18,
+   "best_epoch": 7,
+   "best_val_auroc": 0.9652162295046997,
+   "test": [
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 6660,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold2/seed0",
+   "epochs_run": 27,
+   "best_epoch": 16,
+   "best_val_auroc": 0.9730033166350729,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold2/seed1",
+   "epochs_run": 25,
+   "best_epoch": 14,
+   "best_val_auroc": 0.9690939826286222,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold2/seed2",
+   "epochs_run": 32,
+   "best_epoch": 21,
+   "best_val_auroc": 0.9729843274373293,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold3/seed0",
+   "epochs_run": 19,
+   "best_epoch": 8,
+   "best_val_auroc": 0.9693368350442906,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold3/seed1",
+   "epochs_run": 33,
+   "best_epoch": 22,
+   "best_val_auroc": 0.9636213804013354,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold3/seed2",
+   "epochs_run": 28,
+   "best_epoch": 17,
+   "best_val_auroc": 0.9694721843047011,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold4/seed0",
+   "epochs_run": 28,
+   "best_epoch": 17,
+   "best_val_auroc": 0.9581263560378759,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold4/seed1",
+   "epochs_run": 21,
+   "best_epoch": 10,
+   "best_val_auroc": 0.9526288522272314,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold4/seed2",
+   "epochs_run": 21,
+   "best_epoch": 10,
+   "best_val_auroc": 0.9517123694662813,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold5/seed0",
+   "epochs_run": 25,
+   "best_epoch": 14,
+   "best_val_auroc": 0.9938521553379261,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1"
+   ],
+   "n_train": 8258,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold5/seed1",
+   "epochs_run": 24,
+   "best_epoch": 13,
+   "best_val_auroc": 0.991746636307898,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1"
+   ],
+   "n_train": 8258,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "loso6/fold5/seed2",
+   "epochs_run": 22,
+   "best_epoch": 11,
+   "best_val_auroc": 0.9916310401292365,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1"
+   ],
+   "n_train": 8258,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold0/seed0",
+   "epochs_run": 32,
+   "best_epoch": 21,
+   "best_val_auroc": 0.9429580202665387,
+   "test": [
+    "S1",
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 4284,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold0/seed1",
+   "epochs_run": 40,
+   "best_epoch": 31,
+   "best_val_auroc": 0.9345840081990493,
+   "test": [
+    "S1",
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 4284,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold0/seed2",
+   "epochs_run": 19,
+   "best_epoch": 8,
+   "best_val_auroc": 0.938000989131133,
+   "test": [
+    "S1",
+    "S2"
+   ],
+   "val": [
+    "S3"
+   ],
+   "n_train": 4284,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold1/seed0",
+   "epochs_run": 27,
+   "best_epoch": 16,
+   "best_val_auroc": 0.9730033166350729,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold1/seed1",
+   "epochs_run": 25,
+   "best_epoch": 14,
+   "best_val_auroc": 0.9690939826286222,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold1/seed2",
+   "epochs_run": 32,
+   "best_epoch": 21,
+   "best_val_auroc": 0.9729843274373293,
+   "test": [
+    "S3"
+   ],
+   "val": [
+    "S4"
+   ],
+   "n_train": 7312,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold2/seed0",
+   "epochs_run": 19,
+   "best_epoch": 8,
+   "best_val_auroc": 0.9693368350442906,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold2/seed1",
+   "epochs_run": 33,
+   "best_epoch": 22,
+   "best_val_auroc": 0.9636213804013354,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold2/seed2",
+   "epochs_run": 28,
+   "best_epoch": 17,
+   "best_val_auroc": 0.9694721843047011,
+   "test": [
+    "S4"
+   ],
+   "val": [
+    "S5"
+   ],
+   "n_train": 7790,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold3/seed0",
+   "epochs_run": 28,
+   "best_epoch": 17,
+   "best_val_auroc": 0.9581263560378759,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold3/seed1",
+   "epochs_run": 21,
+   "best_epoch": 10,
+   "best_val_auroc": 0.9526288522272314,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold3/seed2",
+   "epochs_run": 21,
+   "best_epoch": 10,
+   "best_val_auroc": 0.9517123694662813,
+   "test": [
+    "S5"
+   ],
+   "val": [
+    "S6"
+   ],
+   "n_train": 8852,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold4/seed0",
+   "epochs_run": 23,
+   "best_epoch": 12,
+   "best_val_auroc": 0.9400459784275152,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1",
+    "S2"
+   ],
+   "n_train": 5824,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold4/seed1",
+   "epochs_run": 17,
+   "best_epoch": 6,
+   "best_val_auroc": 0.9349158923268027,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1",
+    "S2"
+   ],
+   "n_train": 5824,
+   "git_commit": "e6b2489"
+  },
+  {
+   "run": "merged5/fold4/seed2",
+   "epochs_run": 19,
+   "best_epoch": 8,
+   "best_val_auroc": 0.9513231400141761,
+   "test": [
+    "S6"
+   ],
+   "val": [
+    "S1",
+    "S2"
+   ],
+   "n_train": 5824,
+   "git_commit": "e6b2489"
+  }
+ ]
+}

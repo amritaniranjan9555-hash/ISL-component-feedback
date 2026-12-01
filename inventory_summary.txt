@@ -1,0 +1,39 @@
+VIDEO INVENTORY SUMMARY
+=======================
+Scanned folder : preprocessed/Greetings
+Backend        : header
+Total videos   : 190
+Readable       : 190
+Unreadable     : 0
+
+Videos per sign:
+  48. Hello                    21
+  49. How are you              21
+  50. Alright                  21
+  51. Good Morning             21
+  52. Good afternoon           22
+  53. Good evening             21
+  54. Good night               21
+  55. Thank you                21
+  56. Pleased                  21
+
+FPS distribution:
+     15.00 fps : 190
+
+Resolution distribution (width x height):
+     640x360 : 190
+
+Duration (seconds):
+  min     : 1.667  (preprocessed/Greetings/51. Good Morning/MVI_0048.mp4)
+  max     : 4.000  (preprocessed/Greetings/49. How are you/MVI_0093.mp4)
+  mean    : 2.713
+  median  : 2.633
+
+Frame count:
+  min 25, max 60, mean 40.7
+
+NOTE: 29 filenames appear in more than one sign folder
+      (always identify a video by its full path, not its filename):
+      MVI_0037.mp4, MVI_0038.mp4, MVI_0039.mp4, MVI_0040.mp4, MVI_0042.mp4, MVI_0043.mp4, MVI_0044.mp4, MVI_0045.mp4, MVI_0046.mp4, MVI_0047.mp4 ...
+
+signer_id column is blank: fill it in manually.

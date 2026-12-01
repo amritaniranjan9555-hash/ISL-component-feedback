@@ -1,0 +1,107 @@
+{
+ "hand": "right",
+ "n_same": 19,
+ "n_other": 169,
+ "components": {
+  "movement": {
+   "unit": "shoulder widths",
+   "median": {
+    "same_sign_median": 0.08283571330656817,
+    "other_sign_median": 0.1739243626519179,
+    "auc": 0.8592105263157894,
+    "other_unavailable": 9
+   },
+   "min": {
+    "same_sign_median": 0.058916618399945685,
+    "other_sign_median": 0.13053331303176824,
+    "auc": 0.8898026315789473,
+    "other_unavailable": 9
+   },
+   "by_other_sign_median_of_medians": {
+    "48. Hello": 0.20815269252739488,
+    "49. How are you": 0.1692607120733006,
+    "50. Alright": 0.12845651666120333,
+    "51. Good Morning": 0.1275690699738782,
+    "52. Good afternoon": 0.22613221151837412,
+    "53. Good evening": 0.23789629142596122,
+    "54. Good night": 0.16493895748533607,
+    "56. Pleased": 0.17333280269380963
+   }
+  },
+  "handshape": {
+   "unit": "std units",
+   "median": {
+    "same_sign_median": 0.8109049350156443,
+    "other_sign_median": 1.2401712551192685,
+    "auc": 0.9605263157894737,
+    "other_unavailable": 9
+   },
+   "min": {
+    "same_sign_median": 0.49077517422688155,
+    "other_sign_median": 1.1152352919544402,
+    "auc": 0.9891447368421052,
+    "other_unavailable": 9
+   },
+   "by_other_sign_median_of_medians": {
+    "48. Hello": 1.1055860052439541,
+    "49. How are you": 1.341211062558837,
+    "50. Alright": 1.6261679545338357,
+    "51. Good Morning": 1.2412522119770988,
+    "52. Good afternoon": 1.1709431627378666,
+    "53. Good evening": 1.2438186131584918,
+    "54. Good night": 1.225747382143183,
+    "56. Pleased": 1.1758069831974596
+   }
+  },
+  "location": {
+   "unit": "shoulder widths",
+   "median": {
+    "same_sign_median": 0.125318366849768,
+    "other_sign_median": 0.31424094451865686,
+    "auc": 0.9588815789473685,
+    "other_unavailable": 9
+   },
+   "min": {
+    "same_sign_median": 0.07062001306486132,
+    "other_sign_median": 0.22324655949665625,
+    "auc": 0.9707236842105263,
+    "other_unavailable": 9
+   },
+   "by_other_sign_median_of_medians": {
+    "48. Hello": 0.47877473639840495,
+    "49. How are you": 0.26594749497968506,
+    "50. Alright": 0.16867462801871988,
+    "51. Good Morning": 0.2687182055236394,
+    "52. Good afternoon": 0.4415513343224078,
+    "53. Good evening": 0.3117385024771155,
+    "54. Good night": 0.2866004498939464,
+    "56. Pleased": 0.37213015504802216
+   }
+  },
+  "orientation": {
+   "unit": "degrees",
+   "median": {
+    "same_sign_median": 20.45702520509716,
+    "other_sign_median": 66.2556486693176,
+    "auc": 0.9868421052631579,
+    "other_unavailable": 13
+   },
+   "min": {
+    "same_sign_median": 10.10460704174535,
+    "other_sign_median": 53.76129209721497,
+    "auc": 0.9962887989203779,
+    "other_unavailable": 13
+   },
+   "by_other_sign_median_of_medians": {
+    "48. Hello": 66.01974183481514,
+    "49. How are you": 64.2136285855531,
+    "50. Alright": 38.48204603818431,
+    "51. Good Morning": 71.08130572352704,
+    "52. Good afternoon": 76.4553585632143,
+    "53. Good evening": 77.99091678752828,
+    "54. Good night": 64.84039111876332,
+    "56. Pleased": 40.27946112452325
+   }
+  }
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "scheme": "loso6",
+ "folds": [
+  {
+   "fold": 0,
+   "tau": 19.966600058598704,
+   "val_n": 37,
+   "val_measurable": 37,
+   "refs_per_sign": {
+    "Alright": 8,
+    "Good Morning": 8,
+    "Good afternoon": 13,
+    "Good evening": 6,
+    "Good night": 6,
+    "Hello": 8,
+    "How are you": 9,
+    "Pleased": 3,
+    "Thank you": 11
+   }
+  },
+  {
+   "fold": 1,
+   "tau": 7.920800120364669,
+   "val_n": 34,
+   "val_measurable": 28,
+   "refs_per_sign": {
+    "Alright": 4,
+    "Good Morning": 6,
+    "Good afternoon": 9,
+    "Good evening": 4,
+    "Good night": 3,
+    "Hello": 12,
+    "How are you": 8,
+    "Pleased": 0,
+    "Thank you": 9
+   }
+  },
+  {
+   "fold": 2,
+   "tau": 5.607016345432707,
+   "val_n": 27,
+   "val_measurable": 17,
+   "refs_per_sign": {
+    "Alright": 3,
+    "Good Morning": 7,
+    "Good afternoon": 8,
+    "Good evening": 4,
+    "Good night": 2,
+    "Hello": 13,
+    "How are you": 8,
+    "Pleased": 1,
+    "Thank you": 9
+   }
+  },
+  {
+   "fold": 3,
+   "tau": 12.78427495530545,
+   "val_n": 27,
+   "val_measurable": 27,
+   "refs_per_sign": {
+    "Alright": 5,
+    "Good Morning": 10,
+    "Good afternoon": 9,
+    "Good evening": 7,
+    "Good night": 4,
+    "Hello": 10,
+    "How are you": 10,
+    "Pleased": 4,
+    "Thank you": 10
+   }
+  },
+  {
+   "fold": 4,
+   "tau": 18.989456393547066,
+   "val_n": 12,
+   "val_measurable": 12,
+   "refs_per_sign": {
+    "Alright": 7,
+    "Good Morning": 11,
+    "Good afternoon": 9,
+    "Good evening": 8,
+    "Good night": 6,
+    "Hello": 11,
+    "How are you": 13,
+    "Pleased": 4,
+    "Thank you": 12
+   }
+  },
+  {
+   "fold": 5,
+   "tau": 17.43439652782372,
+   "val_n": 36,
+   "val_measurable": 36,
+   "refs_per_sign": {
+    "Alright": 9,
+    "Good Morning": 10,
+    "Good afternoon": 12,
+    "Good evening": 7,
+    "Good night": 7,
+    "Hello": 10,
+    "How are you": 12,
+    "Pleased": 4,
+    "Thank you": 13
+   }
+  }
+ ],
+ "gates": {
+  "false_alarm_real": 0.1,
+  "false_alarm_timewarp": 0.1,
+  "recall_sev2": 0.6,
+  "precision": 0.8
+ },
+ "n_items": 8996,
+ "false_alarm_real": [
+  0.07692307692307693,
+  0.038461538461538464,
+  0.12179487179487179
+ ],
+ "false_alarm_timewarp": [
+  0.087248322147651,
+  0.05,
+  0.12837837837837837
+ ],
+ "recall_sev2": [
+  0.15789473684210525,
+  0.10408161644221124,
+  0.21781691337976816
+ ],
+ "recall_all_clear": [
+  0.14869888475836432,
+  0.09643317260402857,
+  0.20742684097968234
+ ],
+ "ambiguous_flagged": [
+  0.05202312138728324,
+  0.016391215253029223,
+  0.09660669191919183
+ ],
+ "other_component_flagged": [
+  0.09017857142857143,
+  0.05534802795773153,
+  0.12992614725752663
+ ],
+ "precision": [
+  0.20860495436766624,
+  0.14484755206375907,
+  0.2901620334460612
+ ],
+ "not_measurable_share": {
+  "real": 0.09826589595375723,
+  "timewarp": 0.13872832369942195,
+  "movement": 0.10182303245887062,
+  "other_component": 0.10083493898522801
+ },
+ "auroc_real_vs_clear": 0.6710733338250117,
+ "per_session_false_alarm_real": {
+  "S1": 0.027777777777777776,
+  "S2": 0.15151515151515152,
+  "S3": 0.2727272727272727,
+  "S4": 0.0,
+  "S5": 0.0,
+  "S6": 0.0
+ },
+ "per_type_recall": {
+  "dominant.movement.amplitude_large.s1": "9/71",
+  "dominant.movement.amplitude_large.s2": "14/79",
+  "dominant.movement.amplitude_large.s3": "17/95",
+  "dominant.movement.amplitude_small.s1": "9/76",
+  "dominant.movement.amplitude_small.s2": "13/95",
+  "dominant.movement.amplitude_small.s3": "18/96",
+  "dominant.movement.direction.s1": "8/61",
+  "dominant.movement.direction.s2": "7/82",
+  "dominant.movement.direction.s3": "13/91",
+  "dominant.movement.repeat.s2": "11/93",
+  "dominant.movement.truncate.s1": "5/51",
+  "dominant.movement.truncate.s2": "13/90",
+  "dominant.movement.truncate.s3": "23/96"
+ },
+ "gate_pass": {
+  "false_alarm_real": true,
+  "false_alarm_timewarp": true,
+  "recall_sev2": false,
+  "precision": false
+ }
+}

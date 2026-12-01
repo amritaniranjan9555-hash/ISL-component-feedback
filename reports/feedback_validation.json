@@ -1,0 +1,1774 @@
+{
+ "timestamp": "20261113_013358",
+ "cases": {
+  "known_thank_you": {
+   "title": "Known 'Thank you' (leave-one-out)",
+   "input": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/known_thank_you",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 34,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.8346488896871631,
+       "reference_percentile": 63.1578947368421,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.1195761849610488,
+       "reference_percentile": 36.84210526315789,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.07683647402907383,
+       "reference_percentile": 15.789473684210526,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 17.23153944647185,
+       "reference_percentile": 21.052631578947366,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6207251445400375,
+       "reference_percentile": 11.76470588235294,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.12477196748422298,
+       "reference_percentile": 41.17647058823529,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.0815105365698662,
+       "reference_percentile": 17.647058823529413,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 17.384359171658176,
+       "reference_percentile": 11.76470588235294,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "known_thank_you_2": {
+   "title": "Known 'Thank you', other session (leave-one-out)",
+   "input": "preprocessed/Greetings/55. Thank you/MVI_0058.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/known_thank_you_2",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 36,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_0058.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6886490076386731,
+       "reference_percentile": 15.789473684210526,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.12936470039864317,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.12768424352177687,
+       "reference_percentile": 78.94736842105263,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 20.56204988437664,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6589262583342637,
+       "reference_percentile": 29.411764705882355,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.11796893019981484,
+       "reference_percentile": 35.294117647058826,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.10581913822544836,
+       "reference_percentile": 52.94117647058824,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 22.001455499227276,
+       "reference_percentile": 52.94117647058824,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "other_sign_alright": {
+   "title": "Different sign: Alright",
+   "input": "preprocessed/Greetings/50. Alright/MVI_0037.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/other_sign_alright",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 44,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/50. Alright/MVI_0037.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 19,
+     "self_excluded": false,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 1.5974997946546121,
+       "reference_percentile": 100.0,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.17416950866395664,
+       "reference_percentile": 73.68421052631578,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.1257777607204409,
+       "reference_percentile": 73.68421052631578,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 46.43306280717938,
+       "reference_percentile": 100.0,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape differs from the reference handshape.",
+       [
+        "Your pinky finger is more bent than in the references; try straightening it a little.",
+        "Your ring finger is more bent than in the references; try straightening it a little."
+       ]
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation may need adjustment.",
+       [
+        "In the references the palm mostly faces towards you and upwards; in your attempt it faces more to your left and towards you."
+       ]
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 17,
+     "self_excluded": false,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 1.7571493863873742,
+       "reference_percentile": 100.0,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.17765037478250972,
+       "reference_percentile": 82.35294117647058,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.11990139796776172,
+       "reference_percentile": 58.82352941176471,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 34.194929411275346,
+       "reference_percentile": 94.11764705882352,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape differs from the reference handshape.",
+       [
+        "Your pinky finger is more bent than in the references; try straightening it a little.",
+        "Your ring finger is more bent than in the references; try straightening it a little."
+       ]
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "other_sign_hello": {
+   "title": "Different sign: Hello",
+   "input": "preprocessed/Greetings/48. Hello/MVI_0029.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/other_sign_hello",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 38,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/48. Hello/MVI_0029.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [
+    "Most reference signers use both hands for this sign. Your left hand stayed down (resting) during the recording."
+   ],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 19,
+     "self_excluded": false,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 1.0498706338097081,
+       "reference_percentile": 84.21052631578947,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 0.5533951778882594,
+       "reference_percentile": 100.0,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 0.22689268643901578,
+       "reference_percentile": 100.0,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 73.75200434940758,
+       "reference_percentile": 100.0,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location differs from the references.",
+       [
+        "Your hand is further to your right than in the references; move it slightly to your left."
+       ]
+      ],
+      [
+       "movement",
+       "Your movement differs from the references.",
+       [
+        "Your movement is larger than in the references; try a smaller, more controlled movement.",
+        "Your hand travels further up and down than in the references."
+       ]
+      ],
+      [
+       "orientation",
+       "Your palm orientation may need adjustment.",
+       [
+        "In the references the palm mostly faces towards you and upwards; in your attempt it faces more to your left and downwards.",
+        "In the references the fingers mostly point upwards and away from you (forwards); yours point more upwards."
+       ]
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 17,
+     "self_excluded": false,
+     "quality_coverage": 0.0,
+     "components": {
+      "handshape": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "location": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "movement": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "orientation": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Handshape was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "location",
+       "Hand location was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "movement",
+       "Movement was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "orientation",
+       "Palm orientation was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "component_unavailable": {
+   "title": "One component unavailable (orientation)",
+   "input": "preprocessed/Greetings/50. Alright/MVI_9965.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/component_unavailable",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 47,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/50. Alright/MVI_9965.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 19,
+     "self_excluded": false,
+     "quality_coverage": 0.812,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 1.7961299674908466,
+       "reference_percentile": 100.0,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.1662610156685066,
+       "reference_percentile": 73.68421052631578,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.12845651666120333,
+       "reference_percentile": 78.94736842105263,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 19 references (need 10); too few valid frames"
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape differs from the reference handshape.",
+       [
+        "Your pinky finger is more bent than in the references; try straightening it a little.",
+        "Your ring finger is more bent than in the references; try straightening it a little."
+       ]
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       [
+        "You signed more slowly than the reference signers."
+       ]
+      ],
+      [
+       "orientation",
+       "Palm orientation was not assessed: distance available for only 0 of 19 references (need 10); too few valid frames.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 17,
+     "self_excluded": false,
+     "quality_coverage": 0.8,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "outside",
+       "distance": 1.6008488297683743,
+       "reference_percentile": 94.11764705882352,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.1639610053082096,
+       "reference_percentile": 64.70588235294117,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.09399585402234348,
+       "reference_percentile": 47.05882352941176,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 34.80152054536602,
+       "reference_percentile": 94.11764705882352,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape differs from the reference handshape.",
+       [
+        "Your pinky finger is more bent than in the references; try straightening it a little.",
+        "Your ring finger is more bent than in the references; try straightening it a little."
+       ]
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       [
+        "In the references the palm mostly faces towards you and to your right; in your attempt it faces more to your right."
+       ]
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "missing_hand_landmarks": {
+   "title": "Missing hand landmarks (excluded low-quality 'Thank you')",
+   "input": "preprocessed/Greetings/55. Thank you/MVI_0112.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/missing_hand_landmarks",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 45,
+    "converted": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_0112.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [
+    "Your right hand was detected in only 44% of the signing, so its results are not reliable. Make sure the hand stays clearly visible (good light, not too fast, inside the camera frame).",
+    "Your left hand was detected in only 4% of the signing, so its results are not reliable. Make sure the hand stays clearly visible (good light, not too fast, inside the camera frame)."
+   ],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 19,
+     "self_excluded": false,
+     "quality_coverage": 0.444,
+     "components": {
+      "handshape": {
+       "status": "unreliable",
+       "band": "within",
+       "distance": 0.9307972689843127,
+       "reference_percentile": 78.94736842105263,
+       "reason": "attempt's right hand: active-range coverage 0.44 < 0.5"
+      },
+      "location": {
+       "status": "unreliable",
+       "band": "outside",
+       "distance": 0.3356532131103967,
+       "reference_percentile": 100.0,
+       "reason": "attempt's right hand: active-range coverage 0.44 < 0.5"
+      },
+      "movement": {
+       "status": "unreliable",
+       "band": "outside",
+       "distance": 0.24938347139067693,
+       "reference_percentile": 100.0,
+       "reason": "attempt's right hand: active-range coverage 0.44 < 0.5"
+      },
+      "orientation": {
+       "status": "unreliable",
+       "band": "close",
+       "distance": 20.31345852752416,
+       "reference_percentile": 42.10526315789473,
+       "reason": "attempt's right hand: active-range coverage 0.44 < 0.5"
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Handshape was not assessed: attempt's right hand: active-range coverage 0.44 < 0.5.",
+       []
+      ],
+      [
+       "location",
+       "Hand location was not assessed: attempt's right hand: active-range coverage 0.44 < 0.5.",
+       []
+      ],
+      [
+       "movement",
+       "Movement was not assessed: attempt's right hand: active-range coverage 0.44 < 0.5.",
+       []
+      ],
+      [
+       "orientation",
+       "Palm orientation was not assessed: attempt's right hand: active-range coverage 0.44 < 0.5.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 17,
+     "self_excluded": false,
+     "quality_coverage": 0.044,
+     "components": {
+      "handshape": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "location": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "movement": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      },
+      "orientation": {
+       "status": "unavailable",
+       "band": null,
+       "distance": null,
+       "reference_percentile": null,
+       "reason": "distance available for only 0 of 17 references (need 9); too few valid frames"
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Handshape was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "location",
+       "Hand location was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "movement",
+       "Movement was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ],
+      [
+       "orientation",
+       "Palm orientation was not assessed: distance available for only 0 of 17 references (need 9); too few valid frames.",
+       []
+      ]
+     ]
+    }
+   },
+   "landmarks_identical_to_stored": true
+  },
+  "original_mov_9986": {
+   "title": "Original 1080p/25fps .MOV, converted (webcam-style path)",
+   "input": "extracted/Greetings/55. Thank you/MVI_9986.MOV",
+   "output_dir": "feedback_outputs/validation_20261113_013358/original_mov_9986",
+   "video": {
+    "fps": 25.0,
+    "width": 1920,
+    "height": 1080,
+    "frames": 56,
+    "converted": true,
+    "output_fps": 15.0,
+    "output_size": [
+     640,
+     360
+    ],
+    "output_frames": 34,
+    "flipped": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.852192636856772,
+       "reference_percentile": 63.1578947368421,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.1172732282835077,
+       "reference_percentile": 26.31578947368421,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.08843644863594446,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 22.12233422120486,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.7524173273988887,
+       "reference_percentile": 52.94117647058824,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.12217564436255157,
+       "reference_percentile": 35.294117647058826,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.0866760412136428,
+       "reference_percentile": 23.52941176470588,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 23.78338613071093,
+       "reference_percentile": 58.82352941176471,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    }
+   }
+  },
+  "original_mov_0060": {
+   "title": "Original .MOV, converted",
+   "input": "extracted/Greetings/55. Thank you/MVI_0060.MOV",
+   "output_dir": "feedback_outputs/validation_20261113_013358/original_mov_0060",
+   "video": {
+    "fps": 25.0,
+    "width": 1920,
+    "height": 1080,
+    "frames": 56,
+    "converted": true,
+    "output_fps": 15.0,
+    "output_size": [
+     640,
+     360
+    ],
+    "output_frames": 34,
+    "flipped": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_0060.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.822511912254766,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.11210227081708954,
+       "reference_percentile": 15.789473684210526,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.09521982983170656,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 21.083886730776214,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6808443951772141,
+       "reference_percentile": 35.294117647058826,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.1182951767394394,
+       "reference_percentile": 35.294117647058826,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.0777329137378439,
+       "reference_percentile": 5.88235294117647,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 19.269117363132217,
+       "reference_percentile": 11.76470588235294,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    }
+   }
+  },
+  "original_mov_9949": {
+   "title": "Original .MOV, converted",
+   "input": "extracted/Greetings/55. Thank you/MVI_9949.MOV",
+   "output_dir": "feedback_outputs/validation_20261113_013358/original_mov_9949",
+   "video": {
+    "fps": 25.0,
+    "width": 1920,
+    "height": 1080,
+    "frames": 57,
+    "converted": true,
+    "output_fps": 15.0,
+    "output_size": [
+     640,
+     360
+    ],
+    "output_frames": 34,
+    "flipped": false
+   },
+   "recording": null,
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_9949.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.7861095472607053,
+       "reference_percentile": 36.84210526315789,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.12186130651411425,
+       "reference_percentile": 47.368421052631575,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.07289680585328029,
+       "reference_percentile": 0.0,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 24.332859551456636,
+       "reference_percentile": 68.42105263157895,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       [
+        "In the references the fingers mostly point away from you (forwards) and upwards; yours point more upwards."
+       ]
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6929023419104188,
+       "reference_percentile": 47.05882352941176,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.09653353463477389,
+       "reference_percentile": 0.0,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.09155458752879975,
+       "reference_percentile": 47.05882352941176,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 26.66353987615957,
+       "reference_percentile": 70.58823529411765,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is similar to the references, with small differences.",
+       []
+      ]
+     ]
+    }
+   }
+  },
+  "simulated_webcam": {
+   "title": "Simulated webcam capture (record_webcam reading a video file)",
+   "input": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "output_dir": "feedback_outputs/validation_20261113_013358/simulated_webcam",
+   "video": {
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "frames": 34,
+    "converted": false
+   },
+   "recording": {
+    "source": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+    "recorded_frames": 34,
+    "measured_fps": 14.999999999999998,
+    "output_frames": 34,
+    "output_size": [
+     640,
+     360
+    ],
+    "flipped": false
+   },
+   "excluded_source": "preprocessed/Greetings/55. Thank you/MVI_9986.mp4",
+   "reproducible": true,
+   "consistency_errors": [],
+   "capture_notes": [],
+   "hands": {
+    "right": {
+     "role": "primary",
+     "n_refs": 18,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.8215236757694995,
+       "reference_percentile": 57.89473684210527,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.11898396152859161,
+       "reference_percentile": 31.57894736842105,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.07935671869333609,
+       "reference_percentile": 21.052631578947366,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 19.568811323193216,
+       "reference_percentile": 36.84210526315789,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is close to the references.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    },
+    "left": {
+     "role": "secondary",
+     "n_refs": 16,
+     "self_excluded": true,
+     "quality_coverage": 1.0,
+     "components": {
+      "handshape": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.6116710794961067,
+       "reference_percentile": 5.88235294117647,
+       "reason": ""
+      },
+      "location": {
+       "status": "assessed",
+       "band": "within",
+       "distance": 0.13270776519915384,
+       "reference_percentile": 52.94117647058824,
+       "reason": ""
+      },
+      "movement": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 0.09382018168357323,
+       "reference_percentile": 47.05882352941176,
+       "reason": ""
+      },
+      "orientation": {
+       "status": "assessed",
+       "band": "close",
+       "distance": 16.679053313158846,
+       "reference_percentile": 0.0,
+       "reason": ""
+      }
+     },
+     "feedback": [
+      [
+       "handshape",
+       "Your handshape is close to the references.",
+       []
+      ],
+      [
+       "location",
+       "Your hand location is similar to the references, with small differences.",
+       []
+      ],
+      [
+       "movement",
+       "Your movement is close to the references.",
+       []
+      ],
+      [
+       "orientation",
+       "Your palm orientation is close to the references.",
+       []
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "snapshot_before": {
+  "raw_landmarks": [
+   "f9ef558f128e1cdaaaa0b30b107e404acaae0749390eab27daf8fb2b258d4c10",
+   191
+  ],
+  "features": [
+   "f7d864e50bb3d734ef0f661aa7dc37aadb72b8fa0c22c4d418e8fe4ed06288c8",
+   190
+  ],
+  "reference_bank": [
+   "d6764159abe499ce77359f8e6beb43240c11503d9b993dd176191773561c57ca",
+   55
+  ]
+ },
+ "converted_vs_preprocessed": {
+  "MVI_9986": {
+   "right/handshape": {
+    "converted": [
+     "assessed",
+     "within",
+     0.852192636856772
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.8346488896871631
+    ],
+    "same_band": true
+   },
+   "right/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.1172732282835077
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.1195761849610488
+    ],
+    "same_band": true
+   },
+   "right/movement": {
+    "converted": [
+     "assessed",
+     "within",
+     0.08843644863594446
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.07683647402907383
+    ],
+    "same_band": false
+   },
+   "right/orientation": {
+    "converted": [
+     "assessed",
+     "within",
+     22.12233422120486
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     17.23153944647185
+    ],
+    "same_band": false
+   },
+   "left/handshape": {
+    "converted": [
+     "assessed",
+     "within",
+     0.7524173273988887
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.6207251445400375
+    ],
+    "same_band": false
+   },
+   "left/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.12217564436255157
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.12477196748422298
+    ],
+    "same_band": true
+   },
+   "left/movement": {
+    "converted": [
+     "assessed",
+     "close",
+     0.0866760412136428
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.0815105365698662
+    ],
+    "same_band": true
+   },
+   "left/orientation": {
+    "converted": [
+     "assessed",
+     "within",
+     23.78338613071093
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     17.384359171658176
+    ],
+    "same_band": false
+   }
+  },
+  "MVI_0060": {
+   "right/handshape": {
+    "converted": [
+     "assessed",
+     "within",
+     0.822511912254766
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.8541292803054448
+    ],
+    "same_band": true
+   },
+   "right/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.11210227081708954
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.11634357375229282
+    ],
+    "same_band": true
+   },
+   "right/movement": {
+    "converted": [
+     "assessed",
+     "within",
+     0.09521982983170656
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.1020518146207981
+    ],
+    "same_band": true
+   },
+   "right/orientation": {
+    "converted": [
+     "assessed",
+     "within",
+     21.083886730776214
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     18.57961368328359
+    ],
+    "same_band": false
+   },
+   "left/handshape": {
+    "converted": [
+     "assessed",
+     "close",
+     0.6808443951772141
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.6544761724792407
+    ],
+    "same_band": true
+   },
+   "left/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.1182951767394394
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.12869548448848436
+    ],
+    "same_band": true
+   },
+   "left/movement": {
+    "converted": [
+     "assessed",
+     "close",
+     0.0777329137378439
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.08142505808521963
+    ],
+    "same_band": true
+   },
+   "left/orientation": {
+    "converted": [
+     "assessed",
+     "close",
+     19.269117363132217
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     21.284446549243903
+    ],
+    "same_band": true
+   }
+  },
+  "MVI_9949": {
+   "right/handshape": {
+    "converted": [
+     "assessed",
+     "close",
+     0.7861095472607053
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.8207723596747754
+    ],
+    "same_band": false
+   },
+   "right/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.12186130651411425
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.125318366849768
+    ],
+    "same_band": true
+   },
+   "right/movement": {
+    "converted": [
+     "assessed",
+     "close",
+     0.07289680585328029
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.08395853691921604
+    ],
+    "same_band": false
+   },
+   "right/orientation": {
+    "converted": [
+     "assessed",
+     "within",
+     24.332859551456636
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     20.30385593607664
+    ],
+    "same_band": false
+   },
+   "left/handshape": {
+    "converted": [
+     "assessed",
+     "close",
+     0.6929023419104188
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.6863331076200303
+    ],
+    "same_band": true
+   },
+   "left/location": {
+    "converted": [
+     "assessed",
+     "close",
+     0.09653353463477389
+    ],
+    "preprocessed": [
+     "assessed",
+     "close",
+     0.11145456601752751
+    ],
+    "same_band": true
+   },
+   "left/movement": {
+    "converted": [
+     "assessed",
+     "close",
+     0.09155458752879975
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     0.10611748973614377
+    ],
+    "same_band": false
+   },
+   "left/orientation": {
+    "converted": [
+     "assessed",
+     "within",
+     26.66353987615957
+    ],
+    "preprocessed": [
+     "assessed",
+     "within",
+     27.418407621548265
+    ],
+    "same_band": true
+   }
+  }
+ },
+ "snapshot_after": {
+  "raw_landmarks": [
+   "f9ef558f128e1cdaaaa0b30b107e404acaae0749390eab27daf8fb2b258d4c10",
+   191
+  ],
+  "features": [
+   "f7d864e50bb3d734ef0f661aa7dc37aadb72b8fa0c22c4d418e8fe4ed06288c8",
+   190
+  ],
+  "reference_bank": [
+   "d6764159abe499ce77359f8e6beb43240c11503d9b993dd176191773561c57ca",
+   55
+  ]
+ },
+ "existing_outputs_unchanged": true
+}

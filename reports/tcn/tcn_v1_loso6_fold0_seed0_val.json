@@ -1,0 +1,34 @@
+{
+ "val_sessions": [
+  "S2"
+ ],
+ "auroc": {
+  "dominant.handshape": 0.9195060217506189,
+  "dominant.location": 0.8076933273562487,
+  "dominant.orientation": 0.8350169993330405,
+  "nondominant.handshape": 0.9604998438441928,
+  "nondominant.location": 0.8885597226599433,
+  "nondominant.orientation": 0.8565951641734876
+ },
+ "n_clear": {
+  "dominant.handshape": 687,
+  "dominant.location": 444,
+  "dominant.orientation": 341,
+  "nondominant.handshape": 119,
+  "nondominant.location": 95,
+  "nondominant.orientation": 72
+ },
+ "sign_match_auroc": 0.8560055050701582,
+ "sign_match_auroc_real_only": 0.8575602629656683,
+ "median_p_real_correct": {
+  "dominant.handshape": 0.06726501882076263,
+  "dominant.location": 0.19402451813220978,
+  "dominant.orientation": 0.09128136932849884,
+  "nondominant.handshape": 0.0006212430889718235,
+  "nondominant.location": 0.0036452438216656446,
+  "nondominant.orientation": 0.0004680409037973732
+ },
+ "best_epoch": 1,
+ "best_val_loss": 0.7144910654937507,
+ "git_commit": "8f9f1272b2d2be5f91a1d694905ef0d66c6c0ab8"
+}
